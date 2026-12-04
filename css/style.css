@@ -155,10 +155,10 @@ a {
 /* Крестик вместо буквы «Т» в надписи УКАЗАТЕЛИ */
 .brand__cross {
     display: inline-block;
-    width: .49em;
-    height: .88em;
+    width: .53em;
+    height: .95em;
     vertical-align: baseline;
-    margin: 0 -.015em;
+    margin: 0 0 0 -.06em;
 }
 
 .brand__cross svg {
