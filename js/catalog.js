@@ -552,6 +552,48 @@ window.CATALOG = [
             "в самых трудных обстоятельствах."
     },
 
+    {
+        id: "bible-puzzle-easy",
+        title: "Библейские пятнашки «Иисус — добрый пастырь»",
+        category: "games",
+        type: "пазл",
+        theme: "Жизнь Иисуса",
+        access: "free",
+        cover: "assets/covers/bible-puzzle-easy.png",
+        url: "bible-puzzle-easy/",
+        description:
+            "Пятнашки из 9 кусочков: передвигая фрагменты, собери картину «Иисус — добрый пастырь». " +
+            "Простой уровень — удобно начинать с младшими."
+    },
+
+    {
+        id: "bible-memory",
+        title: "Библейская меморина (найди пару)",
+        category: "games",
+        type: "игра",
+        theme: "Библия",
+        access: "free",
+        cover: "assets/covers/bible-memory.png",
+        url: "bible-memory/",
+        description:
+            "Меморина: переворачивай карточки и находи одинаковые пары. " +
+            "Тренирует внимание и память, а заодно знакомит с библейскими образами."
+    },
+
+    {
+        id: "bible-puzzle-hard",
+        title: "Библейские пятнашки «Всё могу в укрепляющем меня Иисусе»",
+        category: "games",
+        type: "пазл",
+        theme: "Жизнь Иисуса",
+        access: "free",
+        cover: "assets/covers/bible-puzzle-hard.png",
+        url: "bible-puzzle-hard/",
+        description:
+            "Пятнашки из 16 кусочков: собери картину со словами «Всё могу в укрепляющем меня Иисусе». " +
+            "Уровень сложнее — для тех, кто уже прошёл простой."
+    },
+
     /* ==================== АППЛИКАЦИИ ==================== */
 
     {
