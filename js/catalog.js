@@ -370,23 +370,247 @@ window.CATALOG = [
         description:
             "Игра о героях веры: пройди подвиг и вспомни людей, которые доверяли Богу " +
             "в самых трудных обстоятельствах."
-    }
+    },
 
-    /* ==================== АППЛИКАЦИИ ====================
-       Когда пришлёте список — добавляем сюда блоки вида:
+    /* ==================== АППЛИКАЦИИ ==================== */
 
-    ,{
-        id: "apostol-pavel",
+    {
+        id: "adamieva",
+        title: "Адам и Ева: Спрятались от Бога",
+        category: "applique",
+        type: "аппликация",
+        theme: "Ветхий Завет",
+        access: "free",
+        cover: "assets/covers/adamieva.png",
+        files: [
+            { label: "Скачать лист с заданием", path: "assets/appliques/adamieva.pdf" }
+        ],
+        description:
+            "Аппликация с заданиями по истории грехопадения. Дети вырезают фигурки первых людей, " +
+            "спрятавшихся среди деревьев, и разбирают: можно ли укрыться от Бога " +
+            "и что Он делает, когда мы ошиблись."
+    },
+
+    {
+        id: "daniilvorvu",
+        title: "Даниил в львином рву",
+        category: "applique",
+        type: "аппликация",
+        theme: "Пророки",
+        access: "free",
+        cover: "assets/covers/daniilvorvu.png",
+        files: [
+            { label: "Скачать лист с заданием", path: "assets/appliques/daniilvorvu.pdf" }
+        ],
+        description:
+            "Аппликация с заданиями по истории Даниила. Вырежи и собери сцену рва со львами " +
+            "и поговори о верности Богу, которая не зависит от обстоятельств."
+    },
+
+    {
+        id: "davidi",
+        title: "Давид: картинки для вырезания",
+        category: "applique",
+        type: "набор",
+        theme: "Ветхий Завет",
+        access: "free",
+        cover: "assets/covers/davidi.png",
+        files: [
+            { label: "Картинка 1", path: "assets/appliques/davidi1.pdf" },
+            { label: "Картинка 2", path: "assets/appliques/davidi2.pdf" },
+            { label: "Картинка 3", path: "assets/appliques/davidi3.pdf" }
+        ],
+        description:
+            "Три изображения Давида в разных ситуациях на белом фоне — для вырезания, " +
+            "аппликаций и оформления уроков о юном пастухе."
+    },
+
+    {
+        id: "davidigoliaf",
+        title: "Давид и Голиаф",
+        category: "applique",
+        type: "аппликация",
+        theme: "Ветхий Завет",
+        access: "free",
+        cover: "assets/covers/davidigoliaf.png",
+        files: [
+            { label: "Вариант с цветным фоном", path: "assets/appliques/davidigoliaf1.pdf" },
+            { label: "Вариант на белом фоне", path: "assets/appliques/davidigoliaf2.pdf" }
+        ],
+        description:
+            "Аппликация с заданиями по истории поединка Давида и Голиафа. " +
+            "Два варианта листа: с цветным фоном и на белом — для печати и вырезания."
+    },
+
+    {
+        id: "dvadoma",
+        title: "Два дома",
+        category: "applique",
+        type: "аппликация",
+        theme: "Притчи",
+        access: "free",
+        cover: "assets/covers/dvadoma.png",
+        files: [
+            { label: "Скачать лист с заданием", path: "assets/appliques/dvadoma.pdf" }
+        ],
+        description:
+            "Аппликация с заданиями по притче о двух строителях (Мф. 7:24–27). " +
+            "Дети собирают дом на камне и дом на песке и разбирают, " +
+            "что значит строить жизнь на Слове."
+    },
+
+    {
+        id: "iona",
+        title: "Иона",
+        category: "applique",
+        type: "аппликация",
+        theme: "Пророки",
+        access: "free",
+        cover: "assets/covers/iona.png",
+        files: [
+            { label: "Скачать лист с заданием", path: "assets/appliques/iona.pdf" }
+        ],
+        description:
+            "Аппликация с заданиями по истории Ионы: он во чреве кита, но молится (Иона 2:1). " +
+            "Разговор о том, что от Бога не спрятаться и Он слышит даже оттуда."
+    },
+
+    {
+        id: "iona-nabor",
+        title: "Иона: картинки для вырезания",
+        category: "applique",
+        type: "набор",
+        theme: "Пророки",
+        access: "free",
+        cover: "assets/covers/iona-nabor.png",
+        files: [
+            { label: "Картинка 1", path: "assets/appliques/iona1.pdf" },
+            { label: "Картинка 2", path: "assets/appliques/iona2.pdf" },
+            { label: "Картинка 3", path: "assets/appliques/iona3.pdf" }
+        ],
+        description:
+            "Три изображения Ионы в разных ситуациях на белом фоне — для вырезания " +
+            "и оформления урока о пророке."
+    },
+
+    {
+        id: "jesus",
+        title: "Иисус творит чудеса. Голгофский крест",
+        category: "applique",
+        type: "аппликация",
+        theme: "Жизнь Иисуса",
+        access: "free",
+        cover: "assets/covers/jesus.png",
+        files: [
+            { label: "Вариант 1", path: "assets/appliques/jesus1.pdf" },
+            { label: "Вариант 2", path: "assets/appliques/jesus2.pdf" }
+        ],
+        description:
+            "Аппликация с заданиями о чудесах Христа и Его кресте. " +
+            "Два варианта листа с разным фоном и набором картинок."
+    },
+
+    {
+        id: "jesus-childhood",
+        title: "История рождения и детства Иисуса",
+        category: "applique",
+        type: "набор",
+        theme: "Рождество",
+        access: "free",
+        cover: "assets/covers/jesus-childhood.png",
+        files: [
+            { label: "Скачать хронологические картинки", path: "assets/appliques/jesus3.pdf" }
+        ],
+        description:
+            "Хронологические картинки от Благовещения до крещения — можно вырезать " +
+            "и выстроить всю историю по порядку."
+    },
+
+    {
+        id: "pavel",
         title: "Апостол Павел",
         category: "applique",
         type: "аппликация",
         theme: "Апостолы",
         access: "free",
-        cover: "assets/covers/apostol-pavel.png",
-        file: "assets/appliques/apostol-pavel.pdf",
-        description: "Набор для вырезания и склейки: апостол Павел, Библия, корабль, карта путешествий, якорь."
+        cover: "assets/covers/pavel.png",
+        files: [
+            { label: "Скачать лист с заданием", path: "assets/appliques/pavel.pdf" }
+        ],
+        description:
+            "Аппликация с заданиями об апостоле Павле: он сам, Библия, корабль, " +
+            "карта путешествий, свиток и якорь. Собери сцену и расскажи о миссионерских путях."
+    },
+
+    {
+        id: "rozdestvo-garland",
+        title: "Рождественская гирлянда",
+        category: "applique",
+        type: "набор",
+        theme: "Рождество",
+        access: "free",
+        cover: "assets/covers/rozdestvo-garland.png",
+        files: [
+            { label: "Образец (цветной)", path: "assets/appliques/rozdestvo.pdf" },
+            { label: "Картинки для гирлянды", path: "assets/appliques/rozdestvo1.pdf" }
+        ],
+        description:
+            "Образец цветной гирлянды и картинки для её сборки: вырежи, прикрепи " +
+            "прищепками к верёвке и укрась рождественский уголок."
+    },
+
+    {
+        id: "rozdestvo-cutouts",
+        title: "Рождество: картинки для вырезания",
+        category: "applique",
+        type: "набор",
+        theme: "Рождество",
+        access: "free",
+        cover: "assets/covers/rozdestvo-cutouts.png",
+        files: [
+            { label: "Цветные", path: "assets/appliques/rozdestvo2.pdf" },
+            { label: "Чёрно-белые", path: "assets/appliques/rozdestvo3.pdf" }
+        ],
+        description:
+            "Милые мультяшные картинки для вырезания — цветной и чёрно-белый вариант. " +
+            "Подходят для аппликаций и раскрашивания."
+    },
+
+    {
+        id: "samson",
+        title: "Самсон",
+        category: "applique",
+        type: "аппликация",
+        theme: "Ветхий Завет",
+        access: "free",
+        cover: "assets/covers/samson.png",
+        files: [
+            { label: "Скачать лист с заданием", path: "assets/appliques/samson.pdf" }
+        ],
+        description:
+            "Аппликация с заданиями по истории Самсона. Собери сцену и поговори о силе, " +
+            "данной Богом, и о том, как важно хранить верность."
+    },
+
+    {
+        id: "samson-nabor",
+        title: "Самсон: картинки для вырезания",
+        category: "applique",
+        type: "набор",
+        theme: "Ветхий Завет",
+        access: "free",
+        cover: "assets/covers/samson-nabor.png",
+        files: [
+            { label: "Картинка 1", path: "assets/appliques/samson1.pdf" },
+            { label: "Картинка 2", path: "assets/appliques/samson2.pdf" },
+            { label: "Картинка 3", path: "assets/appliques/samson3.pdf" }
+        ],
+        description:
+            "Три изображения Самсона в разных ситуациях на белом фоне — для вырезания " +
+            "и оформления урока."
     }
-       ==================================================== */
+
+    /* ==================== /АППЛИКАЦИИ ==================== */
 
     /* -------- ШАБЛОН ДЛЯ НОВОГО МАТЕРИАЛА --------
     ,{

@@ -45,7 +45,7 @@
     var modalMeta   = document.getElementById('modalMeta');
     var modalTitle  = document.getElementById('modalTitle');
     var modalDesc   = document.getElementById('modalDesc');
-    var modalOpen   = document.getElementById('modalOpen');
+    var modalActions = document.getElementById('modalActions');
     var modalNote   = document.getElementById('modalNote');
 
     var lastFocused = null;
@@ -198,7 +198,8 @@
 
         var more = document.createElement('span');
         more.className = 'card__more';
-        more.textContent = item.file ? 'Скачать →' : 'Подробнее →';
+        var hasFiles = item.file || (Array.isArray(item.files) && item.files.length);
+        more.textContent = hasFiles ? 'Скачать →' : 'Подробнее →';
 
         body.appendChild(title);
         body.appendChild(meta);
@@ -390,20 +391,8 @@
             isPaid ? 'tag--paid' : 'tag--free'
         ));
 
-        // Кнопка
-        modalOpen.removeAttribute('download');
-
-        if (isPaid) {
-            modalOpen.textContent = 'Получить доступ';
-            modalOpen.href = item.url || item.file || '#';
-        } else if (item.file) {
-            modalOpen.textContent = 'Скачать';
-            modalOpen.href = item.file;
-            modalOpen.setAttribute('download', '');
-        } else {
-            modalOpen.textContent = 'Открыть';
-            modalOpen.href = item.url || '#';
-        }
+        // Кнопки действий
+        buildActions(item, isPaid);
 
         modalNote.hidden = !isPaid;
 
@@ -412,6 +401,69 @@
 
         var closeBtn = modal.querySelector('.modal__close');
         if (closeBtn) closeBtn.focus();
+    }
+
+    // ---------- Кнопки в модальном окне ----------
+    function buildActions(item, isPaid) {
+        modalActions.innerHTML = '';
+
+        // Платный материал — одна кнопка «Получить доступ»
+        if (isPaid) {
+            modalActions.appendChild(makeButton({
+                label: 'Получить доступ',
+                href: item.url || '#' ,
+                kind: 'primary'
+            }));
+            return;
+        }
+
+        // Набор из нескольких файлов
+        if (Array.isArray(item.files) && item.files.length > 0) {
+            item.files.forEach(function (f) {
+                modalActions.appendChild(makeButton({
+                    label: f.label || 'Скачать',
+                    href: f.path,
+                    kind: 'file',
+                    download: true
+                }));
+            });
+            return;
+        }
+
+        // Один файл на скачивание
+        if (item.file) {
+            modalActions.appendChild(makeButton({
+                label: 'Скачать',
+                href: item.file,
+                kind: 'primary',
+                download: true
+            }));
+            return;
+        }
+
+        // Веб-проект
+        modalActions.appendChild(makeButton({
+            label: 'Открыть',
+            href: item.url || '#',
+            kind: 'primary'
+        }));
+    }
+
+    function makeButton(opts) {
+        var a = document.createElement('a');
+        a.className = 'btn ' +
+            (opts.kind === 'file' ? 'btn--file' : 'btn--primary') +
+            ' btn--wide';
+        a.href = opts.href;
+        a.textContent = opts.label;
+
+        if (opts.download) a.setAttribute('download', '');
+        if (/^https?:/i.test(opts.href)) {
+            a.target = '_blank';
+            a.rel = 'noopener';
+        }
+
+        return a;
     }
 
     function makeTag(text, modifier) {
