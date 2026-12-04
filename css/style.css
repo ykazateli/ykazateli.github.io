@@ -158,7 +158,8 @@ a {
     width: .58em;
     height: 1.04em;
     vertical-align: baseline;
-    margin: 0 0 0 -.13em;
+    margin: 0 0 0 -.22em;
+    letter-spacing: 0;
 }
 
 .brand__cross svg {
