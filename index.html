@@ -35,7 +35,7 @@
         <h1 class="hero__title">Всё для урока — в одном месте</h1>
         <p class="hero__lead">
             Интерактивные уроки, игры и аппликации для воскресной школы и домашних занятий.
-            Выбирайте по категории, теме или типу материала.
+            Выбирайте категорию и раздел — или найдите нужное поиском.
         </p>
     </section>
 
@@ -86,20 +86,16 @@
     <!-- ================= ФИЛЬТРЫ ================= -->
     <section class="filters">
         <div class="filters__row">
-            <div class="chips" data-chips="type" role="group" aria-label="Тип материала"></div>
+            <div class="chips" data-chips="section" role="group" aria-label="Раздел"></div>
             <div class="filters__right">
                 <label class="search">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
                         <circle cx="11" cy="11" r="7"></circle>
                         <path d="M20 20l-3.5-3.5"></path>
                     </svg>
-                    <input type="search" id="search" placeholder="Поиск по названию или теме…" autocomplete="off">
+                    <input type="search" id="search" placeholder="Поиск по названию…" autocomplete="off">
                 </label>
             </div>
-        </div>
-
-        <div class="filters__row filters__row--sub">
-            <div class="chips" data-chips="theme" role="group" aria-label="Тема"></div>
         </div>
 
         <div class="filters__row filters__row--sub">
@@ -108,7 +104,7 @@
                 <button class="chip" data-access="free" type="button">Бесплатно</button>
                 <button class="chip" data-access="paid" type="button">По подписке</button>
             </div>
-            <button class="reset" type="button" id="reset" hidden>Сбросить фильтры</button>
+            <button class="reset" type="button" id="reset" hidden>Сбросить</button>
         </div>
     </section>
 

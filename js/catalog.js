@@ -30,7 +30,8 @@ window.CATALOG = [
         title: "Инструкция к жизни 1.0",
         category: "interactive",
         type: "урок",
-        theme: "Основы веры",
+        theme: "Ветхий и Новый Завет",
+        themes: ["Ветхий Завет", "Новый Завет"],
         series: "Вовчик",
         access: "free",
         cover: "assets/covers/manual-1.png",
@@ -46,7 +47,8 @@ window.CATALOG = [
         title: "Инструкция к жизни 2.0",
         category: "interactive",
         type: "урок",
-        theme: "Основы веры",
+        theme: "Ветхий и Новый Завет",
+        themes: ["Ветхий Завет", "Новый Завет"],
         series: "Вовчик",
         access: "free",
         cover: "assets/covers/manual-2.png",
@@ -62,7 +64,7 @@ window.CATALOG = [
         title: "Божьи расстояния",
         category: "interactive",
         type: "урок",
-        theme: "Псалмы",
+        theme: "Ветхий Завет",
         series: "Вовчик",
         access: "free",
         cover: "assets/covers/God-s-distances.png",
@@ -78,7 +80,7 @@ window.CATALOG = [
         title: "Накорми с Иисусом!",
         category: "interactive",
         type: "квест",
-        theme: "Жизнь Иисуса",
+        theme: "Новый Завет",
         access: "free",
         cover: "assets/covers/five-loaves-of-bread.png",
         url: "five-loaves-of-bread/",
@@ -92,7 +94,7 @@ window.CATALOG = [
         title: "Раскрась Истории Христа: Выбери палитру!",
         category: "interactive",
         type: "урок",
-        theme: "Крест",
+        theme: "Новый Завет",
         access: "free",
         cover: "assets/covers/choose-a-palette.png",
         url: "choose-a-palette/",
@@ -106,7 +108,8 @@ window.CATALOG = [
         title: "Достань до неба",
         category: "interactive",
         type: "урок",
-        theme: "Основы веры",
+        theme: "Ветхий и Новый Завет",
+        themes: ["Ветхий Завет", "Новый Завет"],
         access: "free",
         cover: "assets/covers/reach-for-the-sky.png",
         url: "reach-for-the-sky/",
@@ -134,7 +137,7 @@ window.CATALOG = [
         title: "Придите ко Мне",
         category: "interactive",
         type: "история",
-        theme: "Жизнь Иисуса",
+        theme: "Новый Завет",
         access: "free",
         cover: "assets/covers/come-to-me.png",
         url: "come-to-me/",
@@ -142,6 +145,183 @@ window.CATALOG = [
             "Слайдер-история по словам Христа: «Придите ко Мне все труждающиеся и обременённые, " +
             "и Я успокою вас» (Мф. 11:28). Потяните ползунок вправо — и увидите, как Христос " +
             "обнимает уставшего путника."
+    },
+
+    {
+        id: "The-clouds-over-Job",
+        title: "Расчисти тучи над Иовом",
+        category: "interactive",
+        type: "урок",
+        theme: "Ветхий Завет",
+        access: "free",
+        cover: "assets/covers/The-clouds-over-Job.png",
+        url: "The-clouds-over-Job/",
+        description:
+            "Небо Иова затянули тучи боли и чужих советов. Помогите ему их развеять — " +
+            "и увидеть, что стало настоящей надеждой, когда кончились все слова."
+    },
+
+    {
+        id: "remember-the-gospel",
+        title: "Напоминание Павла",
+        category: "interactive",
+        type: "урок",
+        theme: "Новый Завет",
+        access: "free",
+        cover: "assets/covers/remember-the-gospel.png",
+        url: "remember-the-gospel/",
+        description:
+            "Павел писал письма в разные города, но в одном напомнил самое важное. " +
+            "Собери слово из девяти свитков и узнай, что стоит за ним — " +
+            "три главных события (1 Кор. 15:1–4)."
+    },
+
+    {
+        id: "words-of-salvation",
+        title: "Слова спасения",
+        category: "interactive",
+        type: "урок",
+        theme: "Новый Завет",
+        access: "free",
+        cover: "assets/covers/words-of-salvation.png",
+        url: "words-of-salvation/",
+        description:
+            "Дом Корнилия: человек, который делал много добрых дел, молился и помогал бедным. " +
+            "Но ему нужны были слова, которые приносят спасение. " +
+            "Восстанови последовательность проповеди Петра."
+    },
+
+    {
+        id: "a-broken-heart",
+        title: "Разбитое сердце",
+        category: "interactive",
+        type: "урок",
+        theme: "Ветхий и Новый Завет",
+        themes: ["Ветхий Завет", "Новый Завет"],
+        access: "free",
+        cover: "assets/covers/a-broken-heart.png",
+        url: "a-broken-heart/",
+        description:
+            "Обида, потеря, страх или одиночество разбивают сердце — и кажется, что его не склеить. " +
+            "Собери сердце из осколков и увидишь, что Иисус рядом и исцеляет " +
+            "(Ис. 61:1, Иер. 18:4, Пс. 33:19, Мф. 11:28)."
+    },
+
+    {
+        id: "names-of-god",
+        title: "Имена Бога",
+        category: "interactive",
+        type: "карточки",
+        theme: "Ветхий Завет",
+        access: "free",
+        cover: "assets/covers/names-of-god.png",
+        url: "names-of-god/",
+        description:
+            "15 карточек, которые открывают характер Творца через Его имена: Адонай, " +
+            "Эль Шаддай, Иегова-Рафа, Иегова-Шалом. За каждым именем — обещание и глубокий смысл."
+    },
+
+    {
+        id: "family-harvest",
+        title: "Семейный урожай",
+        category: "interactive",
+        type: "урок",
+        theme: "Новый Завет",
+        access: "free",
+        cover: "assets/covers/family-harvest.png",
+        url: "family-harvest/",
+        description:
+            "Поле, которое нужно подготовить к севу: камни, сорняки и птицы мешают урожаю. " +
+            "Семейный интерактив, где у папы, мамы и ребёнка своя задача — " +
+            "и общий вывод в конце."
+    },
+
+    {
+        id: "psalm1-two-ways",
+        title: "Псалом 1. Два пути",
+        category: "interactive",
+        type: "урок",
+        theme: "Ветхий Завет",
+        access: "free",
+        cover: "assets/covers/psalm1-two-ways.png",
+        url: "psalm1-two-ways/",
+        description:
+            "Один из самых важных отрывков Писания показывает два пути: жизни и гибели. " +
+            "Наблюдаем за текстом, сравниваем и понимаем, что значит " +
+            "«быть как дерево, посаженное у воды»."
+    },
+
+    {
+        id: "rock-star-david",
+        title: "Рок-звезда по имени Давид",
+        category: "interactive",
+        type: "урок",
+        theme: "Ветхий Завет",
+        access: "free",
+        cover: "assets/covers/rock-star-david.png",
+        url: "rock-star-david/",
+        description:
+            "Для подростков, которым Библия кажется скучной. Анимация-разговор папы и сына, " +
+            "два интерактива с поиском слов в Писании и неожиданный вывод: " +
+            "Давид был настоящим виртуозом."
+    },
+
+    {
+        id: "The-Bible-about-Me",
+        title: "О ком говорят Писания?",
+        category: "interactive",
+        type: "урок",
+        theme: "Ветхий и Новый Завет",
+        themes: ["Ветхий Завет", "Новый Завет"],
+        access: "free",
+        cover: "assets/covers/The-Bible-about-Me.png",
+        url: "The-Bible-about-Me/",
+        description:
+            "Вместе с Кристиной исследуем слова Иисуса из Ин. 5:39: «Исследуйте Писания… " +
+            "они свидетельствуют о Мне». Найдём Христа в четырёх местах Ветхого Завета."
+    },
+
+    {
+        id: "jesus-is-lord-verses",
+        title: "Иисус Христос — Господь",
+        category: "interactive",
+        type: "карточки",
+        theme: "Новый Завет",
+        access: "free",
+        cover: "assets/covers/jesus-is-lord-verses.png",
+        url: "jesus-is-lord-verses/",
+        description:
+            "8 карточек с самыми ясными стихами Нового Завета о том, что Иисус — Бог. " +
+            "Нажмите на карточку — она перевернётся, и вы прочитаете сам стих."
+    },
+
+    {
+        id: "jeremiah",
+        title: "Подними Иеремию",
+        category: "interactive",
+        type: "квиз",
+        theme: "Ветхий Завет",
+        access: "free",
+        cover: "assets/covers/jeremiah.png",
+        url: "jeremiah/",
+        description:
+            "Готов поднять Иеремию из ямы? Каждый правильный ответ — шаг наверх. " +
+            "Так Библия учит практичному милосердию: увидеть нужду, собрать команду " +
+            "и реально помочь."
+    },
+
+    {
+        id: "he-came",
+        title: "Он пришёл…",
+        category: "interactive",
+        type: "карточки",
+        theme: "Новый Завет",
+        access: "free",
+        cover: "assets/covers/he-came.png",
+        url: "he-came/",
+        description:
+            "Зачем Он пришёл? В Писании много ответов, и они открывают Его цель, миссию и сердце. " +
+            "10 стихов-ключей: нажмите на карточку — увидите полный текст."
     },
 
     /* ==================== ИГРЫ ==================== */
@@ -165,7 +345,7 @@ window.CATALOG = [
         id: "christmas-garland",
         title: "Рождественская гирлянда",
         category: "games",
-        type: "открытка",
+        type: "игра",
         theme: "Рождество",
         access: "free",
         cover: "assets/covers/christmas-garland.png",
