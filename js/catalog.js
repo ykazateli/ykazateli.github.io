@@ -845,6 +845,106 @@ window.CATALOG = [
         description:
             "Три изображения Самсона в разных ситуациях на белом фоне — для вырезания " +
             "и оформления урока."
+    },
+
+    {
+        id: "creationcube",
+        title: "Кубик Блума: Сотворение мира",
+        category: "applique",
+        type: "поделка",
+        theme: "Ветхий Завет",
+        access: "free",
+        cover: "assets/covers/creationcube.png",
+        files: [
+            { label: "Скачать развёртку куба", path: "assets/appliques/creationcube.pdf" }
+        ],
+        description:
+            "Развёртка куба, которую нужно вырезать и склеить. На шести гранях — рисунки " +
+            "о сотворении мира: шесть дней творения и день покоя. Готовый кубик удобно " +
+            "бросать и отвечать на вопросы."
+    },
+
+    {
+        id: "guesswomen",
+        title: "Отгадай библейских женщин",
+        category: "applique",
+        type: "аппликация",
+        theme: "Библия",
+        access: "free",
+        cover: "assets/covers/guesswomen.png",
+        files: [
+            { label: "Скачать лист с заданием", path: "assets/appliques/guesswomen.pdf" }
+        ],
+        description:
+            "Игра-аппликация: по части изображения нужно догадаться, о ком речь, прочитать " +
+            "вопрос и приклеить голову на место. Ева, Сарра, Руфь, Есфирь и Мария."
+    },
+
+    {
+        id: "leviuda",
+        title: "Лев из листьев",
+        category: "applique",
+        type: "поделка",
+        theme: "Пророки",
+        access: "free",
+        cover: "assets/covers/leviuda.png",
+        files: [
+            { label: "Скачать инструкцию", path: "assets/appliques/leviuda.pdf" }
+        ],
+        description:
+            "Поделка из осенних листьев: собери льва и вспомни слова Писания о Льве " +
+            "от колена Иудина (Отк. 5:5) и о том, как лев защищает добычу (Ис. 31:4). " +
+            "На листе — пошаговая инструкция."
+    },
+
+    {
+        id: "seedcube",
+        title: "Кубик Блума: Притча о сеятеле",
+        category: "applique",
+        type: "поделка",
+        theme: "Притчи",
+        access: "free",
+        cover: "assets/covers/seedcube.png",
+        files: [
+            { label: "Скачать развёртку куба", path: "assets/appliques/seedcube.pdf" }
+        ],
+        description:
+            "Куб-развёртка по притче о сеятеле (Мф. 13:1–23). На гранях — сеятель, птицы " +
+            "у дороги, росток в камнях, колючки. Вырежи, склей и бросай: какая грань " +
+            "выпадет, о той части притчи и говорим."
+    },
+
+    {
+        id: "warrior",
+        title: "Одень воина",
+        category: "applique",
+        type: "поделка",
+        theme: "Основы веры",
+        access: "free",
+        cover: "assets/covers/warrior.png",
+        files: [
+            { label: "Скачать лист с заданием", path: "assets/appliques/warrior.pdf" }
+        ],
+        description:
+            "Бумажная кукла-воин и набор снаряжения по Еф. 6:13–17: меч, щит, шлем, " +
+            "броня истины. Вырежи и «одень» воина, разбирая, что значит каждое оружие."
+    },
+
+    {
+        id: "weekbible",
+        title: "Неделя с Библией",
+        category: "applique",
+        type: "задание",
+        theme: "Библия",
+        access: "free",
+        cover: "assets/covers/weekbible.png",
+        files: [
+            { label: "Скачать рабочий лист", path: "assets/appliques/weekbible.pdf" }
+        ],
+        description:
+            "Рабочий лист на семь дней: каждый день — короткое задание и стих. " +
+            "Нарисуй светильник (Пс. 118:105), поделись игрушкой (Еф. 4:32), " +
+            "назови три вещи, за которые благодарен (1 Фес. 5:18)."
     }
 
     /* ==================== /АППЛИКАЦИИ ==================== */
