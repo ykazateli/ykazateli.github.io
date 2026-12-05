@@ -327,6 +327,20 @@ window.CATALOG = [
     /* ==================== ИГРЫ ==================== */
 
     {
+        id: "feeding-5000",
+        title: "Насыщение 5000",
+        category: "games",
+        type: "пазл",
+        theme: "Жизнь Иисуса",
+        access: "free",
+        cover: "assets/covers/feeding-5000.png",
+        url: "feeding-5000/",
+        description:
+            "Пазл по чуду насыщения пяти тысяч. Собери сцену и вспомни: " +
+            "малое в руках Христа становится достаточным для всех."
+    },
+
+    {
         id: "rozdestvo",
         title: "Рождественская раскраска",
         category: "games",
@@ -339,6 +353,48 @@ window.CATALOG = [
             "Онлайн-раскраска со Святым семейством, мозаикой и Вифлеемской звездой. " +
             "Ребёнок сам выбирает цвета и раскрашивает историю Рождества прямо на экране. " +
             "Готовую работу можно скачать."
+    },
+
+    {
+        id: "i-am-the-vine",
+        title: "Я Есмь Лоза",
+        category: "games",
+        type: "пазл",
+        theme: "Жизнь Иисуса",
+        access: "free",
+        cover: "assets/covers/i-am-the-vine.png",
+        url: "i-am-the-vine/",
+        description:
+            "Пазлы по словам Христа «Я есмь Лоза, а вы — ветви». Собери картину " +
+            "и поговори о том, что плод приносит только тот, кто остаётся в Нём."
+    },
+
+    {
+        id: "Jesus-and-Samaritan",
+        title: "Иисус и Самарянка",
+        category: "games",
+        type: "раскраска",
+        theme: "Жизнь Иисуса",
+        access: "free",
+        cover: "assets/covers/Jesus-and-Samaritan.png",
+        url: "Jesus-and-Samaritan/",
+        description:
+            "Раскраска по истории встречи Иисуса с самарянкой у колодца. " +
+            "Ребёнок сам выбирает цвета и оживляет сцену, где Христос даёт воду живую."
+    },
+
+    {
+        id: "solomon-prayer",
+        title: "Молитва Соломона",
+        category: "games",
+        type: "пазл",
+        theme: "Ветхий Завет",
+        access: "free",
+        cover: "assets/covers/solomon-prayer.png",
+        url: "solomon-prayer/",
+        description:
+            "Пазл по молитве Соломона: собери картину и вспомни, что мудрость начинается " +
+            "с просьбы о сердце, способном различать добро и зло."
     },
 
     {
@@ -357,31 +413,17 @@ window.CATALOG = [
     },
 
     {
-        id: "christmas-patches",
-        title: "Рождественские заплатки",
+        id: "david-saves-sheep",
+        title: "Давид спасает овечку",
         category: "games",
-        type: "игра",
-        theme: "Рождество",
+        type: "пазл",
+        theme: "Ветхий Завет",
         access: "free",
-        cover: "assets/covers/christmas-patches.png",
-        url: "christmas-patches/",
+        cover: "assets/covers/david-saves-sheep.png",
+        url: "david-saves-sheep/",
         description:
-            "Рождественская игра-«заплатки»: подбери недостающие фрагменты к картинкам " +
-            "и собери историю Рождества целиком."
-    },
-
-    {
-        id: "Jesus-and-Samaritan",
-        title: "Иисус и Самарянка",
-        category: "games",
-        type: "раскраска",
-        theme: "Жизнь Иисуса",
-        access: "free",
-        cover: "assets/covers/Jesus-and-Samaritan.png",
-        url: "Jesus-and-Samaritan/",
-        description:
-            "Раскраска по истории встречи Иисуса с самарянкой у колодца. " +
-            "Ребёнок сам выбирает цвета и оживляет сцену, где Христос даёт воду живую."
+            "Пазл о юном Давиде-пастухе, который не побоялся защитить овечку. " +
+            "Собери картину и поговори о смелости и заботе."
     },
 
     {
@@ -399,62 +441,6 @@ window.CATALOG = [
     },
 
     {
-        id: "feeding-5000",
-        title: "Насыщение 5000",
-        category: "games",
-        type: "пазл",
-        theme: "Жизнь Иисуса",
-        access: "free",
-        cover: "assets/covers/feeding-5000.png",
-        url: "feeding-5000/",
-        description:
-            "Пазл по чуду насыщения пяти тысяч. Собери сцену и вспомни: " +
-            "малое в руках Христа становится достаточным для всех."
-    },
-
-    {
-        id: "i-am-the-vine",
-        title: "Я Есмь Лоза",
-        category: "games",
-        type: "пазл",
-        theme: "Жизнь Иисуса",
-        access: "free",
-        cover: "assets/covers/i-am-the-vine.png",
-        url: "i-am-the-vine/",
-        description:
-            "Пазлы по словам Христа «Я есмь Лоза, а вы — ветви». Собери картину " +
-            "и поговори о том, что плод приносит только тот, кто остаётся в Нём."
-    },
-
-    {
-        id: "solomon-prayer",
-        title: "Молитва Соломона",
-        category: "games",
-        type: "пазл",
-        theme: "Ветхий Завет",
-        access: "free",
-        cover: "assets/covers/solomon-prayer.png",
-        url: "solomon-prayer/",
-        description:
-            "Пазл по молитве Соломона: собери картину и вспомни, что мудрость начинается " +
-            "с просьбы о сердце, способном различать добро и зло."
-    },
-
-    {
-        id: "david-saves-sheep",
-        title: "Давид спасает овечку",
-        category: "games",
-        type: "пазл",
-        theme: "Ветхий Завет",
-        access: "free",
-        cover: "assets/covers/david-saves-sheep.png",
-        url: "david-saves-sheep/",
-        description:
-            "Пазл о юном Давиде-пастухе, который не побоялся защитить овечку. " +
-            "Собери картину и поговори о смелости и заботе."
-    },
-
-    {
         id: "david-and-goliath",
         title: "Давид и Голиаф",
         category: "games",
@@ -469,31 +455,17 @@ window.CATALOG = [
     },
 
     {
-        id: "coloring-joseph",
-        title: "Сон Фараона",
+        id: "christmas-patches",
+        title: "Рождественские заплатки",
         category: "games",
-        type: "раскраска",
-        theme: "Ветхий Завет",
+        type: "игра",
+        theme: "Рождество",
         access: "free",
-        cover: "assets/covers/coloring-joseph.png",
-        url: "coloring-joseph/",
+        cover: "assets/covers/christmas-patches.png",
+        url: "christmas-patches/",
         description:
-            "Раскраска по сну фараона, который истолковал Иосиф. История о том, " +
-            "как Бог даёт мудрость и ведёт через трудные времена."
-    },
-
-    {
-        id: "coloring",
-        title: "День Жатвы: раскраска",
-        category: "games",
-        type: "раскраска",
-        theme: "Притчи",
-        access: "free",
-        cover: "assets/covers/coloring.png",
-        url: "coloring/",
-        description:
-            "Раскраска о жатве: поле, колосья и труд. Подходит для урока о том, " +
-            "что жатвы много, а делателей мало."
+            "Рождественская игра-«заплатки»: подбери недостающие фрагменты к картинкам " +
+            "и собери историю Рождества целиком."
     },
 
     {
@@ -511,6 +483,20 @@ window.CATALOG = [
     },
 
     {
+        id: "coloring-joseph",
+        title: "Сон Фараона",
+        category: "games",
+        type: "раскраска",
+        theme: "Ветхий Завет",
+        access: "free",
+        cover: "assets/covers/coloring-joseph.png",
+        url: "coloring-joseph/",
+        description:
+            "Раскраска по сну фараона, который истолковал Иосиф. История о том, " +
+            "как Бог даёт мудрость и ведёт через трудные времена."
+    },
+
+    {
         id: "parable-of-the-sower",
         title: "Притча о сеятеле",
         category: "games",
@@ -522,6 +508,20 @@ window.CATALOG = [
         description:
             "Пазлы по притче о сеятеле. Собери сцену и поговори о почве сердца — " +
             "какое слово даёт плод, а какое заглушается."
+    },
+
+    {
+        id: "heroes-of-faith",
+        title: "Герои веры: Подвиг",
+        category: "games",
+        type: "игра",
+        theme: "Вера",
+        access: "free",
+        cover: "assets/covers/heroes-of-faith.png",
+        url: "heroes-of-faith/",
+        description:
+            "Игра о героях веры: пройди подвиг и вспомни людей, которые доверяли Богу " +
+            "в самых трудных обстоятельствах."
     },
 
     {
@@ -539,17 +539,17 @@ window.CATALOG = [
     },
 
     {
-        id: "heroes-of-faith",
-        title: "Герои веры: Подвиг",
+        id: "coloring",
+        title: "День Жатвы: раскраска",
         category: "games",
-        type: "игра",
-        theme: "Вера",
+        type: "раскраска",
+        theme: "Притчи",
         access: "free",
-        cover: "assets/covers/heroes-of-faith.png",
-        url: "heroes-of-faith/",
+        cover: "assets/covers/coloring.png",
+        url: "coloring/",
         description:
-            "Игра о героях веры: пройди подвиг и вспомни людей, которые доверяли Богу " +
-            "в самых трудных обстоятельствах."
+            "Раскраска о жатве: поле, колосья и труд. Подходит для урока о том, " +
+            "что жатвы много, а делателей мало."
     },
 
     {
