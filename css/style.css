@@ -676,6 +676,35 @@ a {
     border-bottom-color: var(--brown);
 }
 
+/* Текстовые страницы: условия, оферта */
+.legal-text h2 {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--brown);
+    margin: 22px 0 8px;
+}
+
+.legal-text h2:first-child {
+    margin-top: 0;
+}
+
+.legal-text p {
+    font-size: .95rem;
+    line-height: 1.65;
+    color: var(--brown-mid);
+    margin-bottom: 10px;
+}
+
+.legal-text a {
+    color: var(--blue);
+    border-bottom: 1px solid rgba(74, 144, 217, .45);
+}
+
+.legal-text a:hover {
+    color: #2c6aa0;
+    border-bottom-color: #2c6aa0;
+}
+
 /* ==================== МОДАЛЬНОЕ ОКНО ==================== */
 
 .modal {
