@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Доступ ко всем материалам — Указатели</title>
+    <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css?v=14">
+    <link rel="icon" type="image/png" href="../assets/Logo.png">
+</head>
+<body>
+
+<div class="app">
+
+    <header class="header">
+        <a class="brand" href="../index.html">
+            <span class="brand__mark">
+                <img class="brand__logo" src="../assets/Logo.png" alt="Указатели">
+            </span>
+            <span class="brand__text">
+                <span class="brand__name">УКАЗА<span class="brand__cross" aria-hidden="true"><svg viewBox="0 0 10 18"><path d="M5 1.3V16.7M1.3 5.8H8.7"></path></svg></span>ЕЛИ</span>
+                <span class="brand__tag">материалы для Библейских уроков</span>
+            </span>
+        </a>
+    </header>
+
+    <main>
+        <p style="margin:18px 0 0"><a href="../index.html" style="color:var(--brown-soft);font-weight:700;font-size:.9rem">← Вернуться в галерею</a></p>
+
+        <section class="hero">
+            <h1 class="hero__title">Доступ ко всем платным материалам</h1>
+            <p class="hero__lead">
+                Одна оплата — и все закрытые материалы ваши. Навсегда, без подписок
+                и без ежемесячных списаний.
+            </p>
+        </section>
+
+        <div class="card" style="max-width:560px;padding:26px 24px;margin-bottom:22px">
+            <div class="card__title" style="font-size:2rem;line-height:1.1">990 ₽</div>
+            <div class="card__meta" style="margin-top:6px">один раз · доступ остаётся навсегда</div>
+
+            <div style="height:1px;background:var(--sand);margin:18px 0"></div>
+
+            <p style="font-weight:800;margin-bottom:10px">Что входит</p>
+            <ul style="list-style:none;padding:0;margin:0 0 18px;display:flex;flex-direction:column;gap:8px">
+                <li>✓ Шесть дней мудрости — 6 уроков о сотворении</li>
+                <li>✓ Путешествия апостола Павла — 3 интерактивные карты</li>
+                <li>✓ Все новые платные материалы, которые выйдут</li>
+                <li>✓ Скачивание файлов без ограничений</li>
+            </ul>
+
+            <a class="btn btn--primary btn--wide" href="https://vk.com/ykazateli_of_christ" target="_blank" rel="noopener">
+                Оформить доступ
+            </a>
+            <p style="font-size:.8rem;color:var(--brown-soft);margin-top:10px;line-height:1.5">
+                Оплата картой и через СБП. Напишите нам — оформим доступ вручную и пришлём код.
+            </p>
+        </div>
+
+        <div class="card" style="max-width:560px;padding:22px 24px;margin-bottom:30px">
+            <p style="font-weight:800;margin-bottom:8px">Уже есть доступ?</p>
+            <p style="font-size:.88rem;color:var(--brown-mid);margin-bottom:14px">
+                Введите код, который вы получили после оплаты.
+            </p>
+            <input class="code-input" id="codeInput" type="text" placeholder="Например: УКАЗАТЕЛИ" autocomplete="off">
+            <p class="code-error" id="codeError" hidden>Код не подошёл. Проверьте написание.</p>
+            <button class="btn btn--primary btn--wide" id="codeSubmit" type="button" style="margin-top:14px">Открыть доступ</button>
+            <p style="font-size:.8rem;color:var(--brown-soft);margin-top:10px">
+                Код запомнится в этом браузере — второй раз вводить не нужно.
+            </p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__brand">Библейская студия анимации «Указатели»</div>
+        <div class="footer__links">
+            <a href="../index.html">Все материалы</a>
+            <a href="https://vk.com/ykazateli_of_christ" target="_blank" rel="noopener">ВКонтакте</a>
+        </div>
+        <div class="footer__note">Все материалы созданы для служения детям и учителям.</div>
+    </footer>
+
+</div>
+
+<script>
+(function () {
+    'use strict';
+    var CODE = 'УКАЗАТЕЛИ';
+    var KEY = 'ykz_access';
+
+    var input = document.getElementById('codeInput');
+    var error = document.getElementById('codeError');
+    var submit = document.getElementById('codeSubmit');
+
+    function normalize(s) {
+        return String(s || '').toLowerCase().replace(/ё/g, 'е').replace(/\s+/g, '');
+    }
+
+    function submitCode() {
+        if (normalize(input.value) === normalize(CODE)) {
+            try { localStorage.setItem(KEY, '1'); } catch (e) {}
+            window.location.href = '../index.html';
+        } else {
+            error.hidden = false;
+            input.select();
+        }
+    }
+
+    submit.addEventListener('click', submitCode);
+    input.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') { e.preventDefault(); submitCode(); }
+    });
+})();
+</script>
+</body>
+</html>

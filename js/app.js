@@ -27,6 +27,11 @@
         games: ['раскраска', 'игра', 'пазл']
     };
 
+    // ---------- Код доступа к платным материалам ----------
+    // Один общий код. Выдаётся покупателю после оплаты.
+    var ACCESS_CODE = 'УКАЗАТЕЛИ';
+    var ACCESS_KEY = 'ykz_access';
+
     var state = {
         category: 'all',
         section: 'all',
@@ -69,6 +74,38 @@
 
     function normalize(str) {
         return (str || '').toLowerCase().replace(/ё/g, 'е');
+    }
+
+    // ---------- Доступ ----------
+    function hasAccess() {
+        try {
+            return localStorage.getItem(ACCESS_KEY) === '1';
+        } catch (e) {
+            return false;
+        }
+    }
+
+    function grantAccess() {
+        try {
+            localStorage.setItem(ACCESS_KEY, '1');
+        } catch (e) {}
+    }
+
+    function revokeAccess() {
+        try {
+            localStorage.removeItem(ACCESS_KEY);
+        } catch (e) {}
+    }
+
+    // Сравнение кода: без учёта регистра, пробелов и ё/е
+    function checkCode(value) {
+        var clean = normalize(String(value || ''))
+            .replace(/\s+/g, '')
+            .toUpperCase();
+        var target = normalize(ACCESS_CODE)
+            .replace(/\s+/g, '')
+            .toUpperCase();
+        return clean === target && clean.length > 0;
     }
 
     function getItems() {
@@ -162,10 +199,13 @@
         fillCover(cover, item);
 
         var badge = document.createElement('span');
+        var unlocked = item.access === 'paid' && hasAccess();
         badge.className = 'card__badge ' + (item.access === 'paid'
-            ? 'card__badge--paid'
+            ? (unlocked ? 'card__badge--own' : 'card__badge--paid')
             : 'card__badge--free');
-        badge.textContent = item.access === 'paid' ? '🔒 Подписка' : 'Бесплатно';
+        badge.textContent = item.access === 'paid'
+            ? (unlocked ? '✓ Доступ открыт' : '🔒 Платный')
+            : 'Бесплатно';
         cover.appendChild(badge);
 
         var body = document.createElement('div');
@@ -188,7 +228,11 @@
         var more = document.createElement('span');
         more.className = 'card__more';
         var hasFiles = item.file || (Array.isArray(item.files) && item.files.length);
-        more.textContent = hasFiles ? 'Скачать →' : 'Подробнее →';
+        if (item.access === 'paid' && !hasAccess()) {
+            more.textContent = 'Получить доступ →';
+        } else {
+            more.textContent = hasFiles ? 'Скачать →' : 'Подробнее →';
+        }
         body.appendChild(more);
 
         card.appendChild(cover);
@@ -337,14 +381,27 @@
         }
 
         var isPaid = item.access === 'paid';
+        var unlocked = isPaid && hasAccess();
+
         modalMeta.appendChild(makeTag(
-            isPaid ? '🔒 По подписке' : 'Бесплатно',
-            isPaid ? 'tag--paid' : 'tag--free'
+            isPaid
+                ? (unlocked ? '✓ Доступ открыт' : '🔒 Платный')
+                : 'Бесплатно',
+            isPaid
+                ? (unlocked ? 'tag--own' : 'tag--paid')
+                : 'tag--free'
         ));
 
-        buildActions(item, isPaid);
+        buildActions(item, isPaid, unlocked);
 
-        modalNote.hidden = !isPaid;
+        if (isPaid && !unlocked) {
+            modalNote.innerHTML =
+                'Доступ ко всем платным материалам — 990 ₽, один раз и навсегда.<br>' +
+                '<a href="#" class="link-code" data-open-code>Уже есть доступ? Ввести код</a>';
+            modalNote.hidden = false;
+        } else {
+            modalNote.hidden = true;
+        }
 
         modal.hidden = false;
         document.body.style.overflow = 'hidden';
@@ -353,12 +410,23 @@
         if (closeBtn) closeBtn.focus();
     }
 
-    function buildActions(item, isPaid) {
+    function buildActions(item, isPaid, unlocked) {
         modalActions.innerHTML = '';
 
-        if (isPaid) {
+        // Платный материал без доступа — ведём на страницу оплаты
+        if (isPaid && !unlocked) {
             modalActions.appendChild(makeButton({
                 label: 'Получить доступ',
+                href: item.buyUrl || 'podpiska/',
+                kind: 'primary'
+            }));
+            return;
+        }
+
+        // Платный материал с доступом — открываем сам материал
+        if (isPaid && unlocked) {
+            modalActions.appendChild(makeButton({
+                label: 'Открыть',
                 href: item.url || '#',
                 kind: 'primary'
             }));
@@ -474,7 +542,67 @@
     });
 
     document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape') closeModal();
+        if (e.key === 'Escape') {
+            closeCodeModal();
+            closeModal();
+        }
+    });
+
+    // ============ КОД ДОСТУПА ============
+    var codeModal = document.getElementById('codeModal');
+    var codeInput = document.getElementById('codeInput');
+    var codeError = document.getElementById('codeError');
+    var codeSubmit = document.getElementById('codeSubmit');
+
+    function openCodeModal(e) {
+        if (e) e.preventDefault();
+        if (!codeModal) return;
+        codeModal.hidden = false;
+        document.body.style.overflow = 'hidden';
+        if (codeError) codeError.hidden = true;
+        if (codeInput) {
+            codeInput.value = '';
+            setTimeout(function () { codeInput.focus(); }, 50);
+        }
+    }
+
+    function closeCodeModal() {
+        if (!codeModal || codeModal.hidden) return;
+        codeModal.hidden = true;
+        document.body.style.overflow = modal.hidden ? '' : 'hidden';
+    }
+
+    function submitCode() {
+        if (!codeInput) return;
+        if (checkCode(codeInput.value)) {
+            grantAccess();
+            closeCodeModal();
+            closeModal();
+            renderAll();
+        } else if (codeError) {
+            codeError.hidden = false;
+            codeInput.select();
+        }
+    }
+
+    if (codeModal) {
+        codeModal.addEventListener('click', function (e) {
+            if (e.target.closest('[data-code-close]')) closeCodeModal();
+        });
+    }
+    if (codeSubmit) codeSubmit.addEventListener('click', submitCode);
+    if (codeInput) {
+        codeInput.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                submitCode();
+            }
+        });
+    }
+
+    // Любая кнопка «Уже есть доступ? Ввести код»
+    document.addEventListener('click', function (e) {
+        if (e.target.closest('[data-open-code]')) openCodeModal(e);
     });
 
     // ============ СТАРТ ============

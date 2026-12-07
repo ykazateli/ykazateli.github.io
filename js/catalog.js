@@ -334,7 +334,8 @@ window.CATALOG = [
         theme: "Новый Завет",
         access: "paid",
         cover: "assets/covers/paul-first-journey.png",
-        url: "https://boosty.to/ykazateli/posts/bae1d3ab-fc95-4783-aadc-0bc3f8d86099",
+        url: "https://ykazateli.com/paul-first-journey/",
+        buyUrl: "podpiska/",
         description:
             "Интерактивная карта первого путешествия Павла и Варнавы: 9 городов. " +
             "Нажимайте точки по порядку — узнаете, что происходило в каждом городе, " +
@@ -349,7 +350,8 @@ window.CATALOG = [
         theme: "Новый Завет",
         access: "paid",
         cover: "assets/covers/paul-second-journey.png",
-        url: "https://boosty.to/ykazateli/posts/bae1d3ab-fc95-4783-aadc-0bc3f8d86099",
+        url: "https://ykazateli.com/paul-second-journey/",
+        buyUrl: "podpiska/",
         description:
             "Второе путешествие — на этот раз Евангелие достигает Европы. " +
             "10 городов от Антиохии до Коринфа: что происходило в каждом " +
@@ -364,7 +366,8 @@ window.CATALOG = [
         theme: "Новый Завет",
         access: "paid",
         cover: "assets/covers/paul-third-journey.png",
-        url: "https://boosty.to/ykazateli/posts/bae1d3ab-fc95-4783-aadc-0bc3f8d86099",
+        url: "https://ykazateli.com/paul-third-journey/",
+        buyUrl: "podpiska/",
         description:
             "Третье, самое длинное путешествие: центром служения стал Ефес, где Павел " +
             "пробыл около трёх лет. 10 мест от Антиохии до Иерусалима — города и регионы " +
@@ -379,7 +382,8 @@ window.CATALOG = [
         theme: "Ветхий Завет",
         access: "paid",
         cover: "assets/covers/six-days-of-wisdom.png",
-        url: "https://boosty.to/ykazateli/posts/5b904a83-6f0e-4790-85cd-6572b4dbc69a",
+        url: "https://ykazateli.com/six-days-of-wisdom/",
+        buyUrl: "podpiska/",
         description:
             "Шесть наглядных уроков о сотворении мира (Бытие 1) под одной ссылкой: " +
             "свет без солнца, твердь, питание всего живого, Владыка Вселенной, " +

@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=13">
+    <link rel="stylesheet" href="css/style.css?v=14">
     <link rel="icon" type="image/png" href="assets/Logo.png">
     <link rel="apple-touch-icon" href="assets/Logo.png">
 </head>
@@ -129,6 +129,7 @@
         <div class="footer__links">
             <a href="https://vk.com/ykazateli_of_christ" target="_blank" rel="noopener">ВКонтакте</a>
             <a href="https://ykazateli.com" target="_blank" rel="noopener">ykazateli.com</a>
+            <a href="#" data-open-code>Уже есть доступ?</a>
         </div>
         <div class="footer__note">Все материалы созданы для служения детям и учителям. Используйте с благодарностью Богу.</div>
     </footer>
@@ -161,7 +162,36 @@
     </div>
 </div>
 
-<script src="js/catalog.js?v=13"></script>
-<script src="js/app.js?v=13"></script>
+<!-- ================= ОКНО ВВОДА КОДА ================= -->
+<div class="modal" id="codeModal" hidden>
+    <div class="modal__backdrop" data-code-close></div>
+    <div class="modal__card modal__card--slim" role="dialog" aria-modal="true" aria-labelledby="codeTitle">
+        <button class="modal__close" type="button" data-code-close aria-label="Закрыть">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M6 6l12 12M18 6L6 18"></path>
+            </svg>
+        </button>
+
+        <div class="modal__body">
+            <h2 class="modal__title" id="codeTitle">Введите код доступа</h2>
+            <p class="modal__desc">
+                Код вы получили после оплаты. Он открывает платные материалы
+                на этом устройстве — второй раз вводить не нужно.
+            </p>
+
+            <input class="code-input" id="codeInput" type="text"
+                   placeholder="Например: УКАЗАТЕЛИ" autocomplete="off" autocapitalize="characters">
+
+            <p class="code-error" id="codeError" hidden>Код не подошёл. Проверьте написание.</p>
+
+            <div class="modal__actions">
+                <button class="btn btn--primary btn--wide" id="codeSubmit" type="button">Открыть доступ</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="js/catalog.js?v=14"></script>
+<script src="js/app.js?v=14"></script>
 </body>
 </html>

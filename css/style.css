@@ -535,6 +535,11 @@ a {
     color: #a3610b;
 }
 
+.card__badge--own {
+    background: rgba(232, 245, 233, .97);
+    color: #2e7d32;
+}
+
 .card__body {
     padding: 14px 16px 18px;
     display: flex;
@@ -771,6 +776,64 @@ a {
 .modal__meta .tag--paid {
     background: #fff3e0;
     color: #a3610b;
+}
+
+.modal__meta .tag--own {
+    background: var(--green-soft);
+    color: #2e7d32;
+}
+
+/* Окно ввода кода доступа */
+.modal__card--slim {
+    max-width: 430px;
+}
+
+.code-input {
+    width: 100%;
+    margin-top: 4px;
+    padding: 14px 18px;
+    border-radius: 14px;
+    border: 1px solid var(--sand);
+    background: #fff;
+    font: inherit;
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--brown);
+    transition: border-color .18s ease, box-shadow .18s ease;
+}
+
+.code-input:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(180, 138, 98, .18);
+}
+
+.code-input::placeholder {
+    font-weight: 600;
+    letter-spacing: .06em;
+    text-transform: none;
+    color: #c0ad99;
+}
+
+.code-error {
+    margin-top: 10px;
+    font-size: .84rem;
+    font-weight: 700;
+    color: #b3261e;
+}
+
+.link-code {
+    color: var(--blue);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    font-weight: 700;
+}
+
+.link-code:hover {
+    color: #2c6aa0;
 }
 
 .modal__title {
