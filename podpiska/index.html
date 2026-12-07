@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../css/style.css?v=18">
+    <link rel="stylesheet" href="../css/style.css?v=19">
     <link rel="icon" type="image/png" href="../assets/Logo.png">
 </head>
 <body>
@@ -69,7 +69,7 @@
             <p style="font-size:.88rem;color:var(--brown-mid);margin-bottom:14px">
                 Введите код, который вы получили после оплаты.
             </p>
-            <input class="code-input" id="codeInput" type="text" placeholder="Например: УКАЗАТЕЛИ" autocomplete="off">
+            <input class="code-input" id="codeInput" type="text" placeholder="Введите код из письма" autocomplete="off">
             <p class="code-error" id="codeError" hidden>Код не подошёл. Проверьте написание.</p>
             <button class="btn btn--primary btn--wide" id="codeSubmit" type="button" style="margin-top:14px">Открыть доступ</button>
             <p style="font-size:.8rem;color:var(--brown-soft);margin-top:10px">
@@ -92,7 +92,7 @@
 <script>
 (function () {
     'use strict';
-    var CODE = 'УКАЗАТЕЛИ';
+    var CODE = 'ДОСТУП-2026';
     var KEY = 'ykz_access';
 
     var input = document.getElementById('codeInput');
@@ -100,7 +100,7 @@
     var submit = document.getElementById('codeSubmit');
 
     function normalize(s) {
-        return String(s || '').toLowerCase().replace(/ё/g, 'е').replace(/\s+/g, '');
+        return String(s || '').toLowerCase().replace(/ё/g, 'е').replace(/[^a-zа-я0-9]/g, '');
     }
 
     function submitCode() {

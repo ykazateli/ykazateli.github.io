@@ -28,8 +28,9 @@
     };
 
     // ---------- Код доступа к платным материалам ----------
-    // Один общий код. Выдаётся покупателю после оплаты.
-    var ACCESS_CODE = 'УКАЗАТЕЛИ';
+    // Может быть несколько кодов: старые продолжают работать,
+    // пока покупатели не получат новые.
+    var ACCESS_CODES = ['ДОСТУП-2026'];
     var ACCESS_KEY = 'ykz_access';
 
     var state = {
@@ -97,15 +98,20 @@
         } catch (e) {}
     }
 
-    // Сравнение кода: без учёта регистра, пробелов и ё/е
+    // Сравнение кода: без учёта регистра, пробелов, дефисов и ё/е
     function checkCode(value) {
-        var clean = normalize(String(value || ''))
-            .replace(/\s+/g, '')
-            .toUpperCase();
-        var target = normalize(ACCESS_CODE)
-            .replace(/\s+/g, '')
-            .toUpperCase();
-        return clean === target && clean.length > 0;
+        function clean(s) {
+            return normalize(String(s || ''))
+                .replace(/[^a-zа-я0-9]/g, '')
+                .toUpperCase();
+        }
+        var typed = clean(value);
+        if (!typed) return false;
+
+        for (var i = 0; i < ACCESS_CODES.length; i++) {
+            if (clean(ACCESS_CODES[i]) === typed) return true;
+        }
+        return false;
     }
 
     function getItems() {
