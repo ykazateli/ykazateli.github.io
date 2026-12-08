@@ -286,6 +286,7 @@
         }
 
         updateResetVisibility();
+        updateAccessLink();
     }
 
     // ---------- Разделы ----------
@@ -619,6 +620,23 @@
             if (e.key === 'Enter') {
                 e.preventDefault();
                 submitCode();
+            }
+        });
+    }
+
+    // ---------- Кнопка «Сбросить доступ» ----------
+    var resetAccessLink = document.getElementById('resetAccess');
+
+    function updateAccessLink() {
+        if (resetAccessLink) resetAccessLink.hidden = !hasAccess();
+    }
+
+    if (resetAccessLink) {
+        resetAccessLink.addEventListener('click', function (e) {
+            e.preventDefault();
+            if (confirm('Закрыть доступ на этом устройстве? Код можно будет ввести снова.')) {
+                revokeAccess();
+                renderAll();
             }
         });
     }
