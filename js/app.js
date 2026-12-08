@@ -33,6 +33,15 @@
     var ACCESS_CODES = ['ДОСТУП-2026'];
     var ACCESS_KEY = 'ykz_access';
 
+    // ---------- Яндекс.Метрика ----------
+    var COUNTER_ID = 114948880;
+
+    function goal(name) {
+        try {
+            if (window.ym) window.ym(COUNTER_ID, 'reachGoal', name);
+        } catch (e) {}
+    }
+
     var state = {
         category: 'all',
         section: 'all',
@@ -424,7 +433,8 @@
             modalActions.appendChild(makeButton({
                 label: 'Получить доступ',
                 href: item.buyUrl || 'podpiska/',
-                kind: 'primary'
+                kind: 'primary',
+                goal: 'paid_click'
             }));
             return;
         }
@@ -434,7 +444,8 @@
             modalActions.appendChild(makeButton({
                 label: 'Открыть',
                 href: item.url || '#',
-                kind: 'primary'
+                kind: 'primary',
+                goal: 'open_paid'
             }));
             return;
         }
@@ -445,7 +456,8 @@
                     label: f.label || 'Скачать',
                     href: f.path,
                     kind: 'file',
-                    download: true
+                    download: true,
+                    goal: 'download'
                 }));
             });
             return;
@@ -456,7 +468,8 @@
                 label: 'Скачать',
                 href: item.file,
                 kind: 'primary',
-                download: true
+                download: true,
+                goal: 'download'
             }));
             return;
         }
@@ -480,6 +493,9 @@
         if (/^https?:/i.test(opts.href)) {
             a.target = '_blank';
             a.rel = 'noopener';
+        }
+        if (opts.goal) {
+            a.addEventListener('click', function () { goal(opts.goal); });
         }
 
         return a;
@@ -582,6 +598,7 @@
         if (!codeInput) return;
         if (checkCode(codeInput.value)) {
             grantAccess();
+            goal('code_ok');
             closeCodeModal();
             closeModal();
             renderAll();
