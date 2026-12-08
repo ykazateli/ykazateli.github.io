@@ -696,6 +696,26 @@ window.CATALOG = [
     /* ==================== АППЛИКАЦИИ ==================== */
 
     {
+        id: "clean-heart",
+        title: "Чистое сердце",
+        category: "applique",
+        type: "видео-аппликация",
+        theme: "Крест",
+        access: "free",
+        cover: "assets/covers/clean-heart.png",
+        video: "assets/videos/clean-heart.mp4",
+        files: [
+            { label: "Лист 1: Голгофа и крест", path: "assets/appliques/clean-heart-1.pdf" },
+            { label: "Лист 2: полоска с сердцем", path: "assets/appliques/clean-heart-2.pdf" }
+        ],
+        description:
+            "Полоска с сердцем проходит сквозь прорези в кресте: чёрные кружки — грехи — " +
+            "остаются на кресте, а сердце выходит чистым. Наглядный урок о том, что Христос " +
+            "взял на Себя наши грехи. В комплекте — два листа для печати и короткое видео, " +
+            "как это собрать."
+    },
+
+    {
         id: "adamieva",
         title: "Адам и Ева: Спрятались от Бога",
         category: "applique",
