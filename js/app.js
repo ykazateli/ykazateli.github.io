@@ -394,13 +394,33 @@
             modalCover.classList.add('is-video');
             var vid = document.createElement('video');
             vid.src = item.video;
-            vid.autoplay = true;
             vid.muted = true;
+            vid.defaultMuted = true;
             vid.loop = true;
-            vid.playsInline = true;
+            vid.autoplay = true;
+            vid.setAttribute('muted', '');
             vid.setAttribute('playsinline', '');
+            vid.setAttribute('webkit-playsinline', '');
+            vid.setAttribute('preload', 'auto');
             vid.className = 'modal__video';
             modalCover.appendChild(vid);
+
+            // Если браузер заблокировал автозапуск — показываем кнопку
+            var playAttempt = vid.play();
+            if (playAttempt && playAttempt.catch) {
+                playAttempt.catch(function () {
+                    var playBtn = document.createElement('button');
+                    playBtn.type = 'button';
+                    playBtn.className = 'video-play';
+                    playBtn.setAttribute('aria-label', 'Смотреть видео');
+                    playBtn.textContent = '▶';
+                    playBtn.addEventListener('click', function () {
+                        vid.play();
+                        playBtn.remove();
+                    });
+                    modalCover.appendChild(playBtn);
+                });
+            }
         } else {
             fillCover(modalCover, item);
         }
