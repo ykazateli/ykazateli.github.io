@@ -23,7 +23,8 @@
 
     // Разделы внутри категорий
     var SECTIONS = {
-        interactive: ['Ветхий Завет', 'Новый Завет'],
+        // У интерактивов разделов нет — тема (Ветхий/Новый Завет) остаётся
+        // только в данных и в поиске.
         games: ['раскраска', 'игра', 'пазл']
     };
 
@@ -129,7 +130,7 @@
 
     // Подпись раздела для карточки и окна
     function sectionLabel(item) {
-        if (item.category === 'interactive') return item.theme || '';
+        if (item.category === 'interactive') return capitalize(item.type);
         if (item.category === 'games') return capitalize(item.type);
         return '';
     }
@@ -147,12 +148,7 @@
             if (state.category !== 'all' && item.category !== state.category) return false;
 
             if (state.section !== 'all' && sections.length) {
-                if (state.category === 'interactive') {
-                    var themes = item.themes || [item.theme];
-                    if (themes.indexOf(state.section) === -1) return false;
-                } else if (item.type !== state.section) {
-                    return false;
-                }
+                if (item.type !== state.section) return false;
             }
 
             if (state.access !== 'all' && item.access !== state.access) return false;
