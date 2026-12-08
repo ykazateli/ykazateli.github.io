@@ -235,7 +235,7 @@
 
         body.appendChild(title);
 
-        var label = sectionLabel(item);
+        var label = item.video ? '▶ Видео-инструкция' : sectionLabel(item);
         if (label) {
             var meta = document.createElement('div');
             meta.className = 'card__meta';
@@ -386,7 +386,24 @@
     function openModal(item, trigger) {
         lastFocused = trigger || document.activeElement;
 
-        fillCover(modalCover, item);
+        modalCover.classList.remove('is-video');
+        if (item.video) {
+            modalCover.innerHTML = '';
+            modalCover.classList.remove('is-placeholder');
+            modalCover.removeAttribute('data-initial');
+            modalCover.classList.add('is-video');
+            var vid = document.createElement('video');
+            vid.src = item.video;
+            vid.autoplay = true;
+            vid.muted = true;
+            vid.loop = true;
+            vid.playsInline = true;
+            vid.setAttribute('playsinline', '');
+            vid.className = 'modal__video';
+            modalCover.appendChild(vid);
+        } else {
+            fillCover(modalCover, item);
+        }
         modalTitle.textContent = item.title || '';
         modalDesc.textContent = item.description || '';
 

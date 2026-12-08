@@ -852,8 +852,34 @@ a {
 }
 
 /* Окно ввода кода доступа */
+/* Окно ввода кода — уже обычного */
 .modal__card--slim {
     max-width: 430px;
+}
+
+/* Видео-инструкция в окне материала */
+.modal__cover.is-video {
+    aspect-ratio: auto;
+    max-height: none;
+    background: var(--parchment);
+    display: grid;
+    place-items: center;
+    padding: 14px;
+}
+
+.modal__video {
+    display: block;
+    max-height: 52vh;
+    max-width: 100%;
+    width: auto;
+    border-radius: 14px;
+    background: #000;
+}
+
+@media (max-width: 700px) {
+    .modal__video {
+        max-height: 44vh;
+    }
 }
 
 .code-input {
