@@ -223,6 +223,13 @@
             : 'Бесплатно';
         cover.appendChild(badge);
 
+        if (item.isNew) {
+            var newBadge = document.createElement('span');
+            newBadge.className = 'card__new';
+            newBadge.textContent = 'Новинка';
+            cover.appendChild(newBadge);
+        }
+
         var body = document.createElement('div');
         body.className = 'card__body';
 

@@ -540,6 +540,22 @@ a {
     color: #2e7d32;
 }
 
+/* Ленточка «Новинка» */
+.card__new {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 2;
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .02em;
+    color: #fff;
+    background: linear-gradient(135deg, #e05a47 0%, #c0392b 100%);
+    box-shadow: 0 3px 10px rgba(192, 57, 43, .45);
+}
+
 .card__body {
     padding: 14px 16px 18px;
     display: flex;

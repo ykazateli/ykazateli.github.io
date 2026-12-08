@@ -23,6 +23,23 @@
 
 window.CATALOG = [
 
+    {
+        id: "color-christmas",
+        title: "Раскрась Рождество",
+        category: "interactive",
+        type: "квест",
+        theme: "Новый Завет",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/color-christmas.png",
+        url: "https://ykazateli.com/color-christmas/",
+        buyUrl: "podpiska/",
+        description:
+            "Оживший карандаш Штрих рисует ночь Рождества, а ребёнок помогает ей наполниться " +
+            "красками: каждый верный ответ добавляет новый цвет на картину. " +
+            "Не раскраска, а путешествие, где ребёнок становится соавтором чуда."
+    },
+
     /* ==================== ИНТЕРАКТИВЫ ==================== */
 
     {
