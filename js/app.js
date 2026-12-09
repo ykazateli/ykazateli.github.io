@@ -387,7 +387,9 @@
         lastFocused = trigger || document.activeElement;
 
         modalCover.classList.remove('is-video');
-        if (item.video) {
+        // Видео: у бесплатных — всем, у платных — только с открытым доступом
+        var canSeeVideo = item.video && (item.access !== 'paid' || hasAccess());
+        if (canSeeVideo) {
             modalCover.innerHTML = '';
             modalCover.classList.remove('is-placeholder');
             modalCover.removeAttribute('data-initial');
@@ -480,8 +482,12 @@
             return;
         }
 
-        // Платный материал с доступом — открываем сам материал
-        if (isPaid && unlocked) {
+        // Что можно скачать: один файл или несколько
+        var hasFileList = Array.isArray(item.files) && item.files.length > 0;
+        var hasSingleFile = !!item.file;
+
+        // Платный материал с доступом, но без файлов — открываем его по ссылке
+        if (isPaid && unlocked && !hasFileList && !hasSingleFile) {
             modalActions.appendChild(makeButton({
                 label: 'Открыть',
                 href: item.url || '#',
