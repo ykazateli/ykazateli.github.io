@@ -463,7 +463,15 @@ a {
     overflow: hidden;
     text-align: left;
     transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
-    animation: cardIn .32s ease both;
+    /* Анимация появления — только на широких экранах.
+       На мобильных Safari анимация с opacity:0 может не запуститься,
+       и блок остаётся невидимым до касания экрана. */
+}
+
+@media (min-width: 701px) {
+    .card {
+        animation: cardIn .32s ease both;
+    }
 }
 
 .card:hover {
