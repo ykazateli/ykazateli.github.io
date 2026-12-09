@@ -387,8 +387,9 @@
         lastFocused = trigger || document.activeElement;
 
         modalCover.classList.remove('is-video');
-        // Видео: у бесплатных — всем, у платных — только с открытым доступом
-        var canSeeVideo = item.video && (item.access !== 'paid' || hasAccess());
+        // Видео — витрина материала: показываем всем, в том числе у платных.
+        // Скачивание файлов при этом остаётся только для покупателей.
+        var canSeeVideo = !!item.video;
         if (canSeeVideo) {
             modalCover.innerHTML = '';
             modalCover.classList.remove('is-placeholder');
@@ -453,7 +454,10 @@
         buildActions(item, isPaid, unlocked);
 
         if (isPaid && !unlocked) {
-            modalNote.innerHTML =
+            var videoHint = item.video
+                ? 'Видео показывает, как это работает. Лист для печати откроется после оплаты.<br>'
+                : '';
+            modalNote.innerHTML = videoHint +
                 'Доступ ко всем платным материалам — 990 ₽, один раз и навсегда.<br>' +
                 '<a href="#" class="link-code" data-open-code>Уже есть доступ? Ввести код</a>';
             modalNote.hidden = false;
