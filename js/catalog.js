@@ -714,6 +714,25 @@ window.CATALOG = [
     /* ==================== АППЛИКАЦИИ ==================== */
 
     {
+        id: "return-to-father",
+        title: "Возвращение к Отцу",
+        category: "applique",
+        type: "видео-аппликация",
+        theme: "Притчи",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/return-to-father.png",
+        video: "assets/videos/return-to-father.mp4",
+        file: "assets/appliques/return-to-father.pdf",
+        buyUrl: "podpiska/",
+        description:
+            "Отец стоит с распростёртыми руками, а сын приближается к нему, когда тянешь " +
+            "за полоску — через прорезь в листе. Наглядный урок по притче о блудном сыне: " +
+            "Бог ждёт и принимает возвращающегося (Луки 15:17-25). В комплекте — лист " +
+            "для печати и короткое видео, как собрать."
+    },
+
+    {
         id: "clean-heart",
         title: "Чистое сердце",
         category: "applique",
