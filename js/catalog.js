@@ -429,6 +429,22 @@ window.CATALOG = [
     /* ==================== ИГРЫ ==================== */
 
     {
+        id: "christmas-puzzle",
+        title: "Рождественский пазл",
+        category: "games",
+        type: "пазл",
+        theme: "Рождество",
+        access: "free",
+        isNew: true,
+        cover: "assets/covers/christmas-puzzle.png",
+        url: "christmas-puzzle/",
+        description:
+            "Соберите картину первой рождественской ночи — и вспомните события " +
+            "той ночи вместе с детьми. Спокойная игра на 10 минут, после которой " +
+            "легко поговорить о главном."
+    },
+
+    {
         id: "feeding-5000",
         title: "Насыщение 5000",
         category: "games",
