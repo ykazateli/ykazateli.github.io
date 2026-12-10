@@ -445,6 +445,25 @@ window.CATALOG = [
     },
 
     {
+        id: "pastukhi",
+        title: "Ангел и пастухи",
+        category: "games",
+        type: "раскраска",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/pastukhi.png",
+        url: "pastukhi/",
+        file: "assets/appliques/pastukhi.pdf",
+        buyUrl: "podpiska/",
+        description:
+            "Раскраска по рождественской истории: пастухам является ангел с вестью " +
+            "о рождении Спасителя. Ребёнок сам выбирает цвета и шаг за шагом оживляет " +
+            "сцену, а внизу читает стих: «Сегодня родился вам в городе Давидовом " +
+            "Спаситель» (Луки 2:11)."
+    },
+
+    {
         id: "feeding-5000",
         title: "Насыщение 5000",
         category: "games",

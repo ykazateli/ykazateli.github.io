@@ -486,50 +486,43 @@
             return;
         }
 
-        // Что можно скачать: один файл или несколько
-        var hasFileList = Array.isArray(item.files) && item.files.length > 0;
-        var hasSingleFile = !!item.file;
+        // Что можно скачать: список файлов или один файл
+        var files = [];
+        if (Array.isArray(item.files) && item.files.length > 0) {
+            files = item.files;
+        } else if (item.file) {
+            files = [{ label: 'Скачать PDF', path: item.file }];
+        }
 
-        // Платный материал с доступом, но без файлов — открываем его по ссылке
-        if (isPaid && unlocked && !hasFileList && !hasSingleFile) {
+        // 1. Открыть сам материал — интерактив, игру, проект
+        if (item.url) {
             modalActions.appendChild(makeButton({
                 label: 'Открыть',
-                href: item.url || '#',
+                href: item.url,
                 kind: 'primary',
-                goal: 'open_paid'
+                goal: isPaid ? 'open_paid' : 'open_material'
             }));
-            return;
         }
 
-        if (Array.isArray(item.files) && item.files.length > 0) {
-            item.files.forEach(function (f) {
-                modalActions.appendChild(makeButton({
-                    label: f.label || 'Скачать',
-                    href: f.path,
-                    kind: 'file',
-                    download: true,
-                    goal: 'download'
-                }));
-            });
-            return;
-        }
-
-        if (item.file) {
+        // 2. Скачать файлы — бонус или сам материал
+        files.forEach(function (f) {
             modalActions.appendChild(makeButton({
-                label: 'Скачать',
-                href: item.file,
-                kind: 'primary',
+                label: f.label || 'Скачать',
+                href: f.path,
+                kind: 'file',
                 download: true,
                 goal: 'download'
             }));
-            return;
-        }
+        });
 
-        modalActions.appendChild(makeButton({
-            label: 'Открыть',
-            href: item.url || '#',
-            kind: 'primary'
-        }));
+        // 3. На случай, если открывать нечего
+        if (!item.url && files.length === 0) {
+            modalActions.appendChild(makeButton({
+                label: 'Открыть',
+                href: '#',
+                kind: 'primary'
+            }));
+        }
     }
 
     function makeButton(opts) {
