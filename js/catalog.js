@@ -24,6 +24,22 @@
 window.CATALOG = [
 
     {
+        id: "christmas-voices",
+        title: "Рождественские голоса",
+        category: "interactive",
+        type: "квиз",
+        theme: "Рождество",
+        access: "free",
+        isNew: true,
+        cover: "assets/covers/christmas-voices.png",
+        url: "christmas-voices/",
+        description:
+            "В рождественскую ночь и в дни после неё звучали особые голоса. Сопоставьте " +
+            "реплики с героями — Марией, Симеоном, Анной, пастухами, волхвами и Иродом — " +
+            "и услышьте, как по-разному люди встретили Христа."
+    },
+
+    {
         id: "color-christmas",
         title: "Раскрась Рождество",
         category: "interactive",
