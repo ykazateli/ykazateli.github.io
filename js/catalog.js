@@ -782,6 +782,28 @@ window.CATALOG = [
     /* ==================== АППЛИКАЦИИ ==================== */
 
     {
+        id: "christmas-snowflake",
+        title: "Рождественская снежинка",
+        category: "applique",
+        type: "видео-аппликация",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/christmas-snowflake.png",
+        video: "assets/videos/christmas-snowflake.mp4",
+        files: [
+            { label: "Лист 1: снежинка с контурами", path: "assets/appliques/christmas-snowflake-1.pdf" },
+            { label: "Лист 2: персонажи для вырезания", path: "assets/appliques/christmas-snowflake-2.pdf" }
+        ],
+        buyUrl: "podpiska/",
+        description:
+            "Вырежи персонажей рождественской истории и вклей каждого в свой контур " +
+            "на снежинке. Готовую снежинку можно повесить — получится украшение " +
+            "с евангельским сюжетом и стихом: «Ибо ныне родился вам в городе Давидовом " +
+            "Спаситель» (Луки 2:11). В комплекте — два листа для печати и короткое видео."
+    },
+
+    {
         id: "return-to-father",
         title: "Возвращение к Отцу",
         category: "applique",
