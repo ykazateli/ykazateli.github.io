@@ -461,6 +461,22 @@ window.CATALOG = [
     },
 
     {
+        id: "maria-and-angel",
+        title: "Мария и Ангел",
+        category: "games",
+        type: "раскраска",
+        theme: "Рождество",
+        access: "free",
+        isNew: true,
+        cover: "assets/covers/maria-and-angel.png",
+        url: "maria-and-angel/",
+        description:
+            "Раскраска по евангельской истории Благовещения: ангел приносит Марии весть " +
+            "о рождении Иисуса. Внизу — стих: «Не бойся, Мария, ибо Ты обрела благодать " +
+            "у Бога» (Луки 1:30-31)."
+    },
+
+    {
         id: "pastukhi",
         title: "Ангел и пастухи",
         category: "games",
