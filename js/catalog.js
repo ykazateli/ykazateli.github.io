@@ -40,6 +40,23 @@ window.CATALOG = [
     },
 
     {
+        id: "magi-message",
+        title: "Расшифруй послание волхвов",
+        category: "interactive",
+        type: "исследование",
+        theme: "Рождество",
+        access: "free",
+        isNew: true,
+        cover: "assets/covers/magi-message.png",
+        url: "magi-message/",
+        description:
+            "Три дара, три пути — и одно послание. Выбирайте раздел: «Дары», " +
+            "«Мудрецы» или «Эпилог». Что значили золото, ладан и смирна? Кем были " +
+            "волхвы и что они искали на самом деле? В конце — вопрос лично к тебе: " +
+            "а какой дар принесёшь ты?"
+    },
+
+    {
         id: "color-christmas",
         title: "Раскрась Рождество",
         category: "interactive",
