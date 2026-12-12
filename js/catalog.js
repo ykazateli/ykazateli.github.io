@@ -799,6 +799,29 @@ window.CATALOG = [
     /* ==================== АППЛИКАЦИИ ==================== */
 
     {
+        id: "isaiah-scroll",
+        title: "Свиток пророка Исаии",
+        category: "applique",
+        type: "видео-аппликация",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/isaiah-scroll.png",
+        video: "assets/videos/isaiah-scroll.mp4",
+        files: [
+            { label: "Лист 1: статичная часть", path: "assets/appliques/isaiah-scroll-1.pdf" },
+            { label: "Лист 2: свиток", path: "assets/appliques/isaiah-scroll-2.pdf" }
+        ],
+        buyUrl: "podpiska/",
+        description:
+            "Потяни за свиток — и из него появляется пророчество: «Ибо младенец " +
+            "родился нам — Сын дан нам» (Исаия 9:6), а следом его исполнение " +
+            "в Вифлееме. Наглядный урок о том, что Бог держит Свои обещания: сказал " +
+            "за 700 лет до Рождества — и исполнил. В комплекте — два листа для печати " +
+            "и короткое видео, как собрать."
+    },
+
+    {
         id: "christmas-snowflake",
         title: "Рождественская снежинка",
         category: "applique",
