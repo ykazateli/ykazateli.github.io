@@ -75,6 +75,24 @@ window.CATALOG = [
     },
 
     {
+        id: "christ-in-psalms",
+        title: "Христос в Псалмах",
+        category: "interactive",
+        type: "урок",
+        theme: "Псалмы",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/christ-in-psalms.png",
+        url: "psalms/",
+        buyUrl: "podpiska/",
+        description:
+            "Серия из 9 интерактивных уроков: Вступление и восемь псалмов — 2, 15, 21, 22, " +
+            "40, 68, 109 и 117. В каждом уроке — чтение Псалма, задание (найти слова, " +
+            "сопоставить пророчество с событием) и связь с Новым Заветом. Ведёт урок " +
+            "Кристина, а в конце каждого — переход к следующему."
+    },
+
+    {
         id: "color-christmas",
         title: "Раскрась Рождество",
         category: "interactive",
