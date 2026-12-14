@@ -840,6 +840,29 @@ window.CATALOG = [
     },
 
     {
+        id: "emmanuel",
+        title: "Свиток: Еммануил",
+        category: "applique",
+        type: "видео-аппликация",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/emmanuel.png",
+        video: "assets/videos/emmanuel.mp4",
+        files: [
+            { label: "Лист 1: статичная часть", path: "assets/appliques/emmanuel-1.pdf" },
+            { label: "Лист 2: свиток", path: "assets/appliques/emmanuel-2.pdf" }
+        ],
+        buyUrl: "podpiska/",
+        description:
+            "Свиток пророка Исаии о рождении Мессии: потяни за полоску — и появится " +
+            "пророчество «Се, Дева во чреве приимет и родит Сына, и нарекут имя Ему: " +
+            "Еммануил» (Исаия 7:14), а следом его исполнение (Матфея 1:23). " +
+            "Еммануил значит «с нами Бог»: Бог не остался на небесах — Он пришёл. " +
+            "Два листа для чёрно-белой печати и видео-инструкция."
+    },
+
+    {
         id: "christmas-snowflake",
         title: "Рождественская снежинка",
         category: "applique",
