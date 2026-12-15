@@ -75,6 +75,24 @@ window.CATALOG = [
     },
 
     {
+        id: "the-caught-fish",
+        title: "Рыбы Петра",
+        category: "interactive",
+        type: "урок",
+        theme: "Жизнь Иисуса",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/the-caught-fish.png",
+        url: "the-caught-fish/",
+        buyUrl: "podpiska/",
+        description:
+            "Всю ночь Пётр ловил рыбу — и ничего не поймал. Пустые сети, усталость, обида… " +
+            "Но пришёл Иисус и сказал: «Закиньте сеть ещё раз». Поможем Петру собрать чудо: " +
+            "ищем рыбу под водой в виде пазла-заплаток. Узнаем, почему Пётр упал на колени. " +
+            "И сделаем вывод: послушание Христу меняет всё."
+    },
+
+    {
         id: "christ-in-psalms",
         title: "Христос в Псалмах",
         category: "interactive",
