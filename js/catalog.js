@@ -917,6 +917,29 @@ window.CATALOG = [
     },
 
     {
+        id: "scroll-bethlehem",
+        title: "Свиток: Вифлеем",
+        category: "applique",
+        type: "видео-аппликация",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/scroll-bethlehem.png",
+        video: "assets/videos/scroll-bethlehem.mp4",
+        files: [
+            { label: "Лист 1: статичная часть", path: "assets/appliques/scroll-bethlehem-1.pdf" },
+            { label: "Лист 2: свиток", path: "assets/appliques/scroll-bethlehem-2.pdf" }
+        ],
+        buyUrl: "podpiska/",
+        description:
+            "Свиток пророка Михея: потяни за полоску — и появится пророчество " +
+            "«И ты, Вифлеем-Ефрафа... из тебя произойдёт Мне Тот, Который должен быть " +
+            "Владыкою в Израиле» (Михей 5:2), а следом его исполнение: Иисус родился " +
+            "в Вифлееме Иудейском (Матфея 2:1). Бог назвал город за 700 лет до события. " +
+            "Два листа для чёрно-белой печати и видео-инструкция."
+    },
+
+    {
         id: "christmas-snowflake",
         title: "Рождественская снежинка",
         category: "applique",
