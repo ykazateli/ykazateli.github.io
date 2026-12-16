@@ -312,9 +312,10 @@ window.CATALOG = [
         category: "interactive",
         type: "урок",
         theme: "Новый Завет",
-        access: "free",
+        access: "paid",
         cover: "assets/covers/remember-the-gospel.png",
-        url: "remember-the-gospel/",
+        url: "gospel/",
+        buyUrl: "podpiska/",
         description:
             "Павел писал письма в разные города, но в одном напомнил самое важное. " +
             "Собери слово из девяти свитков и узнай, что стоит за ним — " +
