@@ -75,6 +75,27 @@ window.CATALOG = [
     },
 
     {
+        id: "ready-for-battle",
+        title: "К битве готов",
+        category: "interactive",
+        type: "урок",
+        theme: "Новый Завет",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/ready-for-battle.png",
+        url: "ready-for-battle/",
+        files: [
+            { label: "Скачать: воин, снаряжение и рабочий лист", path: "assets/appliques/ready-for-battle.pdf" }
+        ],
+        buyUrl: "podpiska/",
+        description:
+            "Сколько предметов воинского снаряжения перечисляет апостол Павел в Ефесянам 6:14-17? " +
+            "Ребёнок читает стих, отмечает найденное — и разбирает каждый предмет: пояс истины, " +
+            "броня праведности, обувь благовестия, щит веры, шлем спасения, меч духовный. " +
+            "В комплекте: бумажная кукла воина для вырезания и рабочий лист с заданием."
+    },
+
+    {
         id: "christmas-cube",
         title: "Рождественский кубик Блума",
         category: "interactive",
