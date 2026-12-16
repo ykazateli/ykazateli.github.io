@@ -75,6 +75,29 @@ window.CATALOG = [
     },
 
     {
+        id: "christmas-cube",
+        title: "Рождественский кубик Блума",
+        category: "interactive",
+        type: "игра",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/christmas-cube.png",
+        video: "assets/videos/christmas-cube.mp4",
+        url: "christmas-cube/",
+        files: [
+            { label: "Скачать: развёртка кубика", path: "assets/appliques/christmas-cube-1.pdf" },
+            { label: "Скачать: 6 картинок", path: "assets/appliques/christmas-cube-2.pdf" }
+        ],
+        buyUrl: "podpiska/",
+        description:
+            "Интерактивный и бумажный кубик Блума к Рождеству. Нажмите «Бросить кубик» — " +
+            "выпадает одно из шести событий рождественской истории и вопрос для размышления. " +
+            "А развёртка поможет сделать такой же кубик из бумаги: вырезать, склеить и бросать " +
+            "уже в парах. В комплекте — два PDF и видео-пример."
+    },
+
+    {
         id: "the-caught-fish",
         title: "Рыбы Петра",
         category: "interactive",
