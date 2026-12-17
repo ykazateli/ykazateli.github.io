@@ -916,6 +916,28 @@ window.CATALOG = [
     /* ==================== АППЛИКАЦИИ ==================== */
 
     {
+        id: "christmas-flags",
+        title: "Рождественские флажки",
+        category: "applique",
+        type: "видео-аппликация",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/christmas-flags.png",
+        video: "assets/videos/christmas-flags.mp4",
+        files: [
+            { label: "Скачать: лист 1 — флажки", path: "assets/appliques/christmas-flags-1.pdf" },
+            { label: "Скачать: лист 2 — флажки", path: "assets/appliques/christmas-flags-2.pdf" }
+        ],
+        buyUrl: "podpiska/",
+        description:
+            "Рождественские флажки: вырежи, продень верёвочку — и укрась дом к празднику. " +
+            "Шесть флажков с историей Рождества: Мария и Иосиф с Младенцем, пастухи, волхвы, " +
+            "звезда, стих «Ибо ныне родился вам в городе Давидовом Спаситель» (Луки 2:11) " +
+            "и ясли. В комплекте — два листа для печати и короткое видео-инструкция."
+    },
+
+    {
         id: "isaiah-scroll",
         title: "Свиток пророка Исаии",
         category: "applique",
