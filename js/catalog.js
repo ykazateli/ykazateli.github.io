@@ -916,6 +916,24 @@ window.CATALOG = [
     /* ==================== АППЛИКАЦИИ ==================== */
 
     {
+        id: "nativity-stable",
+        title: "Рождественский хлев",
+        category: "applique",
+        type: "видео-аппликация",
+        theme: "Рождество",
+        access: "free",
+        isNew: true,
+        cover: "assets/covers/nativity-stable.png",
+        video: "assets/videos/nativity-stable.mp4",
+        file: "assets/appliques/nativity-stable.pdf",
+        description:
+            "Рождественский хлев: вырежи и сложи по прорези — и хлев встанет во весь рост. " +
+            "На площадке перед ним размещаются Мария и Иосиф, Младенец в яслях, вол и осёл, " +
+            "а сверху — Вифлеемская звезда. Объёмная сцена Рождества, которую ребёнок " +
+            "собирает сам."
+    },
+
+    {
         id: "christmas-flags",
         title: "Рождественские флажки",
         category: "applique",
