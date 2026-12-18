@@ -916,6 +916,25 @@ window.CATALOG = [
     /* ==================== АППЛИКАЦИИ ==================== */
 
     {
+        id: "loaves-and-fishes",
+        title: "Умножение хлебов",
+        category: "applique",
+        type: "видео-аппликация",
+        theme: "Жизнь Иисуса",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/loaves-and-fishes.png",
+        video: "assets/videos/loaves-and-fishes.mp4",
+        file: "assets/appliques/loaves-and-fishes.pdf",
+        buyUrl: "podpiska/",
+        description:
+            "Иисус и мальчик, у которого пять хлебов и две рыбы. Полоска с хлебами и рыбами " +
+            "вставляется в прорезь корзины в руках Христа — и её можно двигать снова и снова: " +
+            "хлебы и рыбы всё прибывают, как в тот день на склоне горы. Наглядный урок о чуде " +
+            "насыщения пяти тысяч (Иоанна 6:1-14). В комплекте — PDF для печати и видео-инструкция."
+    },
+
+    {
         id: "nativity-stable",
         title: "Рождественский хлев",
         category: "applique",
