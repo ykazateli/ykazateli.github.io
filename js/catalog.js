@@ -290,9 +290,10 @@ window.CATALOG = [
         category: "interactive",
         type: "квест",
         theme: "Ветхий Завет",
-        access: "free",
+        access: "paid",
         cover: "assets/covers/where-is-adam.png",
-        url: "where-is-adam/",
+        url: "find-Adam/",
+        buyUrl: "podpiska/",
         description:
             "Отправляемся в Эдемский сад, собираем пазл и находим Адама. А потом разбираемся: " +
             "почему он спрятался, можно ли скрыться от Бога и что делать, когда сам ошибаешься."
