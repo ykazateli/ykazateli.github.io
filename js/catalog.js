@@ -916,6 +916,28 @@ window.CATALOG = [
     /* ==================== АППЛИКАЦИИ ==================== */
 
     {
+        id: "jonah-whale",
+        title: "Иона в чреве кита",
+        category: "applique",
+        type: "видео-аппликация",
+        theme: "Пророки",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/jonah-whale.png",
+        video: "assets/videos/jonah-whale.mp4",
+        files: [
+            { label: "Скачать: лист 1 — основа", path: "assets/appliques/jonah-whale-1.pdf" },
+            { label: "Скачать: лист 2 — рыба", path: "assets/appliques/jonah-whale-2.pdf" }
+        ],
+        buyUrl: "podpiska/",
+        description:
+            "Морское дно, водоросли и Иона. Вырежи большую рыбу, сложи её гармошкой по прорезям " +
+            "и приклей поверх Ионы. Потянешь за хвост — рыба растянется, и внутри покажется Иона. " +
+            "Наглядный урок о том, что от Бога не убежать: Иона был во чреве кита три дня и три " +
+            "ночи и молился там (Иона 2:1-2; Матфея 12:40)."
+    },
+
+    {
         id: "loaves-and-fishes",
         title: "Умножение хлебов",
         category: "applique",
