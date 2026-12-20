@@ -26,6 +26,23 @@ window.CATALOG = [
     
 
     {
+        id: "what-angels-said",
+        title: "Что сказали Ангелы?",
+        category: "interactive",
+        type: "исследование",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/what-angels-said.png",
+        url: "what-angels-said/",
+        buyUrl: "podpiska/",
+        description:
+            "Пять персонажей истории Рождества: Захария, Мария, Иосиф, пастухи и волхвы. " +
+            "Нажимайте на каждого — и увидите, что Ангел сказал именно ему. Слова из Евангелия: " +
+            "Луки 1–2, Матфея 1–2."
+    },
+
+    {
         id: "missing-sheep",
         title: "Пропавшая овца",
         category: "interactive",
@@ -936,6 +953,26 @@ window.CATALOG = [
     },
 
     /* ==================== АППЛИКАЦИИ ==================== */
+
+    {
+        id: "angels-worksheet",
+        title: "Кому что сказал Ангел",
+        category: "applique",
+        type: "задание",
+        theme: "Рождество",
+        access: "free",
+        isNew: true,
+        cover: "assets/covers/angels-worksheet.png",
+        files: [
+            { label: "Скачать: цветной", path: "assets/appliques/angels-worksheet-color.pdf" },
+            { label: "Скачать: чёрно-белый", path: "assets/appliques/angels-worksheet-bw.pdf" }
+        ],
+        description:
+            "Рабочий лист по мотивам интерактива «Что сказали Ангелы?»: впиши имена тех, " +
+            "к кому обращался Ангел, " +
+            "и подумай, почему каждому из них было сказано: «Не бойся!» Два варианта печати: " +
+            "цветной и чёрно-белый (для раскрашивания)."
+    },
 
     {
         id: "jonah-whale",
