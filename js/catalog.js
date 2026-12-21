@@ -26,6 +26,24 @@ window.CATALOG = [
     
 
     {
+        id: "return-to-the-father",
+        title: "Возвращение к Отцу",
+        category: "interactive",
+        type: "урок",
+        theme: "Притчи",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/return-to-the-father.png",
+        url: "return-to-the-father/",
+        buyUrl: "podpiska/",
+        description:
+            "Помоги сыну вернуться домой к Отцу. Прочитай притчу о блудном сыне (Луки 15:11-32) " +
+            "и пройди пять вопросов: почему сын ушёл из дома, что помогло ему опомниться, " +
+            "как встретил его отец. В конце — главное: не наш путь к Богу, а Его бегущая " +
+            "навстречу любовь. Возвращение домой всегда возможно."
+    },
+
+    {
         id: "light-of-christ",
         title: "Свет Христов",
         category: "interactive",
