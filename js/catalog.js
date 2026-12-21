@@ -26,6 +26,24 @@ window.CATALOG = [
     
 
     {
+        id: "light-of-christ",
+        title: "Свет Христов",
+        category: "interactive",
+        type: "игра",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/light-of-christ.png",
+        url: "light-of-christ/",
+        buyUrl: "podpiska/",
+        description:
+            "Шесть картинок о свете: нажимай на кнопку — и мерцает новая картинка со стихом " +
+            "из Писания. «Свет во тьме светит, и тьма не объяла его» (Иоанна 1:5), " +
+            "«Народ, сидящий во тьме, увидел свет великий» (Матфея 4:16), " +
+            "«Я свет миру» (Иоанна 8:12)."
+    },
+
+    {
         id: "traces-of-jonah",
         title: "По следам непослушного пророка",
         category: "interactive",
