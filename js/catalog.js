@@ -26,6 +26,24 @@ window.CATALOG = [
     
 
     {
+        id: "a-bench-of-hope",
+        title: "Скамейка надежды",
+        category: "interactive",
+        type: "урок",
+        theme: "Библия",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/a-bench-of-hope.png",
+        url: "a-bench-of-hope/",
+        buyUrl: "podpiska/",
+        description:
+            "Подойдите и присядьте на скамейку к одинокому мальчику. Его душу борют печаль и сомнения: " +
+            "«Я никому не нужен», «У меня ничего не получается», «Что меня ждёт впереди?» " +
+            "Откройте Библию и подберите стихи, которые вернут ему свет и надежду. Урок о том, " +
+            "что хороший стих не универсален: важно понимать, что говорить, кому, с какой целью и как."
+    },
+
+    {
         id: "return-to-the-father",
         title: "Возвращение к Отцу",
         category: "interactive",
