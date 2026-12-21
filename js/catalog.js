@@ -653,6 +653,22 @@ window.CATALOG = [
     /* ==================== ИГРЫ ==================== */
 
     {
+        id: "kazni-egipet",
+        title: "Казни над Египтом",
+        category: "games",
+        type: "игра",
+        theme: "Ветхий Завет",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/kazni-egipet.png",
+        url: "kazni-egipet/",
+        buyUrl: "podpiska/",
+        description:
+            "Помнишь десять казней египетских? Меморина: 20 карточек — 10 пар. Найди все пары " +
+            "за 55 секунд и вспомни, что Бог сделал, чтобы вывести Свой народ из Египта."
+    },
+
+    {
         id: "find-the-star",
         title: "Найди Вифлеемскую звезду",
         category: "games",
