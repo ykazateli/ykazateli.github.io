@@ -26,6 +26,23 @@ window.CATALOG = [
     
 
     {
+        id: "traces-of-jonah",
+        title: "По следам непослушного пророка",
+        category: "interactive",
+        type: "квест",
+        theme: "Пророки",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/traces-of-Jonah.png",
+        url: "traces-of-Jonah/",
+        buyUrl: "podpiska/",
+        description:
+            "Помнишь историю пророка Ионы? Приглашаем в интерактивное приключение: взять след " +
+            "вместе с собакой Рексом, раскрыть удивительные противоречия в сердце самого пророка " +
+            "и узнать, что хотел сказать Бог этой историей."
+    },
+
+    {
         id: "what-angels-said",
         title: "Что сказали Ангелы?",
         category: "interactive",
