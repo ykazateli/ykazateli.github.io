@@ -26,6 +26,23 @@ window.CATALOG = [
     
 
     {
+        id: "keyword-faith",
+        title: "Ключевое слово: Вера",
+        category: "interactive",
+        type: "исследование",
+        theme: "Библия",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/keyword-faith.png",
+        url: "keyword-faith/",
+        buyUrl: "podpiska/",
+        description:
+            "Индуктивное изучение Галатам 3:6-9: наблюдай, размышляй, применяй. Найди все " +
+            "упоминания слова «вера» в отрывке, ответь на вопросы и сделай вывод — " +
+            "с практическим заданием на неделю."
+    },
+
+    {
         id: "a-bench-of-hope",
         title: "Скамейка надежды",
         category: "interactive",
