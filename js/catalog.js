@@ -26,6 +26,23 @@ window.CATALOG = [
     
 
     {
+        id: "in-the-beginning-was-the-word",
+        title: "В начале было Слово",
+        category: "interactive",
+        type: "исследование",
+        theme: "Библия",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/in-the-beginning-was-the-word.png",
+        url: "in-the-beginning-was-the-word/",
+        buyUrl: "podpiska/",
+        description:
+            "Индуктивное изучение Иоанна 1:1-14: наблюдай, размышляй, применяй. Найди все " +
+            "упоминания «Слова» и местоимения (Он, Оно, Его, Нём), ответь на вопросы " +
+            "и сделай вывод: «Слово стало плотию и обитало с нами» (Ин. 1:14)."
+    },
+
+    {
         id: "way-markers",
         title: "Указатели пути",
         category: "interactive",
