@@ -26,6 +26,23 @@ window.CATALOG = [
     
 
     {
+        id: "way-markers",
+        title: "Указатели пути",
+        category: "interactive",
+        type: "квест",
+        theme: "Библия",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/way-markers.png",
+        url: "way-markers/",
+        buyUrl: "podpiska/",
+        description:
+            "Порой мы оказываемся на распутье. Трудности, вопросы, неизвестность… Кто укажет нам путь? " +
+            "Нажимай на шаг — и откроется стих-указатель. Семь шагов путешествия по Писанию: " +
+            "Псалом 31:8, Притчи 3:5-6, Исаия 42:16, Иоанна 14:6 и другие."
+    },
+
+    {
         id: "keyword-faith",
         title: "Ключевое слово: Вера",
         category: "interactive",
