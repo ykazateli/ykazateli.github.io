@@ -26,6 +26,23 @@ window.CATALOG = [
     
 
     {
+        id: "inductive-bible-study",
+        title: "Индуктивное изучение Библии",
+        category: "interactive",
+        type: "исследование",
+        theme: "Библия",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/inductive-bible-study.png",
+        url: "inductive-bible-study/",
+        buyUrl: "podpiska/",
+        description:
+            "Наблюдение, толкование, применение — три шага, которые помогают не просто читать, " +
+            "а глубоко понимать и применять Слово Божье. Нажми на карточку — и увидишь " +
+            "объяснение и практические шаги."
+    },
+
+    {
         id: "in-the-beginning-was-the-word",
         title: "В начале было Слово",
         category: "interactive",
