@@ -1093,6 +1093,22 @@ window.CATALOG = [
     },
 
     {
+        id: "bible-puzzle-christmas",
+        title: "Библейские пятнашки «Рождество»",
+        category: "games",
+        type: "пазл",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/bible-puzzle-christmas.png",
+        url: "rozdesvo_15/",
+        buyUrl: "podpiska/",
+        description:
+            "Пятнашки из 9 кусочков: передвигая фрагменты, собери картину «Рождество». " +
+            "В награду — стих: «Родился вам в городе Давидовом Спаситель!» (Луки 2:11)."
+    },
+
+    {
         id: "christmas-memo",
         title: "Рождественская меморина",
         category: "games",
