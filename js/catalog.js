@@ -1126,6 +1126,25 @@ window.CATALOG = [
     /* ==================== АППЛИКАЦИИ ==================== */
 
     {
+        id: "baptism-of-jesus",
+        title: "Крещение Иисуса",
+        category: "applique",
+        type: "видео-аппликация",
+        theme: "Жизнь Иисуса",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/baptism-of-jesus.png",
+        video: "assets/videos/baptism-of-jesus.mp4",
+        file: "assets/appliques/baptism-of-jesus.pdf",
+        buyUrl: "podpiska/",
+        description:
+            "Иоанн крестит Иисуса в Иордане. Собери аппликацию и потяни облака в стороны — " +
+            "они разойдутся, и из-под них спустится голубь. Наглядный урок о крещении Иисуса: " +
+            "«...увидел Духа Божия, Который сходил, как голубь» (Матфея 3:16). " +
+            "В комплекте — PDF для печати и видео-инструкция."
+    },
+
+    {
         id: "angels-worksheet",
         title: "Кому что сказал Ангел",
         category: "applique",
