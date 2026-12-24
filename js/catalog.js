@@ -1280,7 +1280,8 @@ window.CATALOG = [
         video: "assets/videos/emmanuel.mp4",
         files: [
             { label: "Лист 1: статичная часть", path: "assets/appliques/emmanuel-1.pdf" },
-            { label: "Лист 2: свиток", path: "assets/appliques/emmanuel-2.pdf" }
+            { label: "Лист 2: свиток", path: "assets/appliques/emmanuel-2.pdf" },
+            { label: "Цветной вариант", path: "assets/appliques/emmanuel-color.pdf" }
         ],
         buyUrl: "podpiska/",
         description:
@@ -1288,7 +1289,7 @@ window.CATALOG = [
             "пророчество «Се, Дева во чреве приимет и родит Сына, и нарекут имя Ему: " +
             "Еммануил» (Исаия 7:14), а следом его исполнение (Матфея 1:23). " +
             "Еммануил значит «с нами Бог»: Бог не остался на небесах — Он пришёл. " +
-            "Два листа для чёрно-белой печати и видео-инструкция."
+            "Два листа для чёрно-белой печати, цветной вариант и видео-инструкция."
     },
 
     {
