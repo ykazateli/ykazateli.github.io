@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Аппликации — «Указатели»</title>
+<meta name="description" content="Аппликации «Указателей»: видео-аппликации, наборы и рабочие листы для воскресной школы и домашних занятий.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Указатели">
+<meta property="og:title" content="Аппликации — «Указатели»">
+<meta property="og:description" content="Аппликации, которые можно распечатать, вырезать и склеить: видео-аппликации, наборы и рабочие листы.">
+<meta property="og:image" content="https://ykazateli.com/assets/og-image.png">
+<meta property="og:url" content="https://ykazateli.com/appliques/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="../assets/Logo.png">
+<style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+        margin: 0;
+        font-family: 'Nunito', 'Segoe UI', system-ui, -apple-system, sans-serif;
+        color: #3f2d1b;
+        background: #fbf4e6;
+        background-image:
+            radial-gradient(circle at 12% 8%, rgba(232, 190, 120, .18), transparent 45%),
+            radial-gradient(circle at 88% 0%, rgba(200, 120, 60, .12), transparent 40%);
+        min-height: 100vh;
+    }
+    a { color: #4A90D9; }
+
+    /* ---------- шапка ---------- */
+    .top {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 16px 18px 4px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+    .brand {
+        font-weight: 700;
+        font-size: .95rem;
+        color: #7a5a2a;
+        text-decoration: none;
+    }
+    .brand span { font-weight: 400; color: #a07a4a; }
+    .top__vk {
+        font-weight: 700;
+        font-size: .92rem;
+        text-decoration: none;
+        color: #4a76a8;
+        border-bottom: 1px solid rgba(74, 118, 168, .4);
+        padding-bottom: 1px;
+    }
+
+    /* ---------- вступление ---------- */
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 8px 18px 40px; }
+    .hero { text-align: center; padding: 18px 0 6px; }
+    .hero h1 {
+        font-size: clamp(1.9rem, 5vw, 2.7rem);
+        line-height: 1.1;
+        margin: 0 0 10px;
+        color: #8a5a1f;
+    }
+    .hero p {
+        margin: 0 auto;
+        max-width: 56ch;
+        font-size: 1rem;
+        line-height: 1.55;
+        color: #6b543a;
+    }
+    .hero .count {
+        margin-top: 8px;
+        font-size: .9rem;
+        color: #a07a4a;
+        font-weight: 600;
+    }
+    .code-link {
+        margin-top: 6px;
+        background: none;
+        border: 0;
+        font-family: inherit;
+        font-size: .86rem;
+        color: #4A90D9;
+        cursor: pointer;
+        text-decoration: underline;
+        border-bottom: none;
+    }
+
+    /* ---------- фильтры ---------- */
+    .chips {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin: 20px 0 6px;
+    }
+    .chip {
+        font-family: inherit;
+        font-size: .9rem;
+        font-weight: 700;
+        color: #6b4a22;
+        background: #fff8ea;
+        border: 1px solid #e8d4b0;
+        border-radius: 999px;
+        padding: 8px 16px;
+        cursor: pointer;
+        transition: .15s;
+    }
+    .chip:hover { background: #fdf0d7; }
+    .chip.is-active {
+        background: #f2c14e;
+        border-color: #f2c14e;
+        color: #3a2a12;
+    }
+
+    /* ---------- сетка карточек ---------- */
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+        gap: 16px;
+        margin-top: 18px;
+    }
+    .card {
+        display: flex;
+        flex-direction: column;
+        text-align: left;
+        padding: 0;
+        border: 1px solid #eadfc4;
+        border-radius: 18px;
+        background: #fffdf7;
+        overflow: hidden;
+        cursor: pointer;
+        font-family: inherit;
+        box-shadow: 0 6px 18px rgba(120, 85, 30, .08);
+        transition: transform .16s ease, box-shadow .16s ease;
+    }
+    .card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 26px rgba(120, 85, 30, .16);
+    }
+    .card:focus-visible { outline: 3px solid #e0a83a; outline-offset: 2px; }
+    .card__img {
+        position: relative;
+        display: block;
+        aspect-ratio: 4 / 3;
+        background: #eadfc8;
+        overflow: hidden;
+    }
+    .card__img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+    .card__badge {
+        position: absolute;
+        top: 8px;
+        left: 8px;
+        font-size: .7rem;
+        font-weight: 800;
+        letter-spacing: .02em;
+        padding: 3px 8px;
+        border-radius: 999px;
+        background: rgba(255, 253, 247, .92);
+        color: #4c7a3a;
+    }
+    .card__badge--paid { color: #9a6a1a; }
+    .card__title {
+        display: block;
+        font-size: .97rem;
+        font-weight: 700;
+        line-height: 1.3;
+        padding: 10px 12px 2px;
+        color: #43301c;
+    }
+    .card__meta {
+        display: block;
+        font-size: .78rem;
+        color: #a07a4a;
+        padding: 0 12px 12px;
+    }
+    .empty {
+        grid-column: 1 / -1;
+        text-align: center;
+        color: #8b7355;
+        padding: 30px 0;
+    }
+
+    /* ---------- футер ---------- */
+    .foot {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 10px 18px 36px;
+        text-align: center;
+        font-size: .88rem;
+        color: #8b7355;
+        border-top: 1px solid #efe2c8;
+    }
+    .foot a { text-decoration: none; border-bottom: 1px solid rgba(74, 144, 217, .35); }
+
+    /* ---------- окно ---------- */
+    .modal {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+    }
+    .modal[hidden] { display: none; }
+    .modal__backdrop {
+        position: absolute;
+        inset: 0;
+        background: rgba(34, 22, 8, .58);
+        backdrop-filter: blur(3px);
+    }
+    .modal__box {
+        position: relative;
+        width: min(620px, 100%);
+        max-height: 92vh;
+        overflow: auto;
+        background: #fffaf0;
+        border-radius: 22px;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, .35);
+    }
+    .modal__close {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        z-index: 2;
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        border: 0;
+        background: rgba(255, 250, 240, .92);
+        color: #5a3f1e;
+        font-size: 1.1rem;
+        cursor: pointer;
+        box-shadow: 0 2px 8px rgba(0,0,0,.18);
+    }
+    .modal__close:hover { background: #f3e2c2; }
+    .modal__cover img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+        background: #eadfc8;
+    }
+    .modal__content { padding: 18px 22px 22px; }
+    .modal__meta {
+        font-size: .76rem;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        font-weight: 700;
+        color: #a07a4a;
+        margin-bottom: 6px;
+    }
+    .modal h2 { font-size: 1.45rem; line-height: 1.2; margin: 0 0 10px; color: #3f2d1b; }
+    .modal p.desc { margin: 0 0 4px; font-size: .97rem; line-height: 1.6; color: #5d462b; }
+    .modal__actions {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 16px;
+    }
+    .btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding: 13px 18px;
+        border-radius: 12px;
+        font-weight: 800;
+        font-size: 1rem;
+        text-decoration: none;
+        cursor: pointer;
+        transition: transform .12s ease, filter .12s ease;
+    }
+    .btn:hover { transform: translateY(-1px); filter: brightness(1.03); }
+    .btn--primary {
+        color: #3a2a12;
+        background: linear-gradient(135deg, #ffe08a, #f0b53a);
+        box-shadow: 0 6px 16px rgba(240, 181, 58, .35);
+    }
+    .btn--donate {
+        color: #fff;
+        background: linear-gradient(135deg, #5c85b8, #4173a8);
+    }
+    .btn--file {
+        color: #5a3f1e;
+        background: #fff7e6;
+        border: 1px solid #e3cda6;
+    }
+    .modal__note {
+        margin-top: 12px;
+        font-size: .84rem;
+        line-height: 1.5;
+        color: #8b7355;
+    }
+    .modal__note strong { color: #6b4a22; }
+    .modal__code {
+        margin-top: 10px;
+        background: none;
+        border: 0;
+        font-family: inherit;
+        font-size: .84rem;
+        color: #4A90D9;
+        cursor: pointer;
+        text-decoration: underline;
+        padding: 0;
+    }
+
+    @media (max-width: 520px) {
+        .grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+        .card__title { font-size: .88rem; padding: 8px 9px 2px; }
+        .card__meta { font-size: .72rem; padding: 0 9px 9px; }
+        .card__badge { font-size: .62rem; padding: 2px 6px; }
+        .modal__content { padding: 14px 16px 18px; }
+    }
+</style>
+</head>
+<body>
+
+<header class="top">
+    <a class="brand" href="../">🕯️ Указатели <span>— материалы для Библейских уроков</span></a>
+    <a class="top__vk" href="https://vk.com/ykazateli_of_christ" target="_blank" rel="noopener">Мы во ВКонтакте</a>
+</header>
+
+<main class="wrap">
+    <section class="hero">
+        <h1>✂️ Аппликации</h1>
+        <p>Всё, что можно распечатать, вырезать и склеить: видео-аппликации, наборы и рабочие листы.
+           Нажмите на карточку — узнаете подробности и сможете открыть или скачать.</p>
+        <p class="count" id="count"></p>
+        <button class="code-link" id="codeBtn" type="button">У меня есть код доступа</button>
+    </section>
+
+    <div class="chips" id="chips" role="tablist" aria-label="Фильтр"></div>
+
+    <div class="grid" id="grid"></div>
+</main>
+
+<footer class="foot">
+    <p>Библейская студия «Указатели» ·
+       <a href="../">ykazateli.com</a> ·
+       <a href="https://vk.com/ykazateli_of_christ" target="_blank" rel="noopener">ВКонтакте</a></p>
+</footer>
+
+<div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" id="backdrop"></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+        <button class="modal__close" id="closeBtn" type="button" aria-label="Закрыть">✕</button>
+        <div class="modal__cover"><img id="mCover" alt=""></div>
+        <div class="modal__content">
+            <div class="modal__meta" id="mMeta"></div>
+            <h2 id="mTitle"></h2>
+            <p class="desc" id="mDesc"></p>
+            <div class="modal__actions" id="mActions"></div>
+            <div class="modal__note" id="mNote"></div>
+        </div>
+    </div>
+</div>
+
+<script src="../js/catalog.js?v=75"></script>
+<script>
+(function () {
+    var CATALOG = Array.isArray(window.CATALOG) ? window.CATALOG : [];
+    var BASE = '../';
+    var VK = 'https://vk.com/ykazateli_of_christ';
+    var VK_DONATE = 'https://vk.ru/ykazateli_of_christ?analytics_screen=group&levelId=3007&source=donut_banner&w=donut_payment-227045903';
+    var ACCESS_KEY = 'ykz_access';
+    var ACCESS_CODES = ['ДОСТУП-2026'];
+    var COUNTER_ID = 114948880;
+
+    function goal(name) {
+        try { if (window.ym) window.ym(COUNTER_ID, 'reachGoal', name); } catch (e) {}
+    }
+
+    function isAppliance(it) {
+        return it.category === 'applique';
+    }
+
+    var CAT_ORDER = { interactive: 0, games: 1, applique: 2 };
+    var items = CATALOG.filter(isAppliance).sort(function (a, b) {
+        var d = (CAT_ORDER[a.category] || 9) - (CAT_ORDER[b.category] || 9);
+        return d !== 0 ? d : 0;
+    });
+
+    function norm(s) {
+        return String(s || '').toLowerCase().replace(/ё/g, 'е').replace(/[^a-zа-я0-9]/g, '').toUpperCase();
+    }
+    function hasAccess() {
+        try { return localStorage.getItem(ACCESS_KEY) === '1'; } catch (e) { return false; }
+    }
+    function tryUnlock(code) {
+        var typed = norm(code);
+        if (!typed) return false;
+        for (var i = 0; i < ACCESS_CODES.length; i++) {
+            if (norm(ACCESS_CODES[i]) === typed) {
+                try { localStorage.setItem(ACCESS_KEY, '1'); } catch (e) {}
+                return true;
+            }
+        }
+        return false;
+    }
+    function escaped(s) {
+        return String(s || '').replace(/[&<>"]/g, function (c) {
+            return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c];
+        });
+    }
+    function typeLabel(item) {
+        return (/[а-яё]/i.test(item.type || '')) ? item.type : (item.type || '');
+    }
+    function categoryLabel(cat) {
+        return cat === 'interactive' ? 'Интерактив' : cat === 'games' ? 'Игра' : 'Аппликация';
+    }
+    function filesOf(item) {
+        if (Array.isArray(item.files) && item.files.length) return item.files;
+        if (item.file) return [{ label: 'Скачать PDF', path: item.file }];
+        return [];
+    }
+
+    var state = { access: 'all' };
+    var grid = document.getElementById('grid');
+    var chips = document.getElementById('chips');
+    var countEl = document.getElementById('count');
+
+    function renderCounts() {
+        var free = items.filter(function (i) { return i.access !== 'paid'; }).length;
+        var paid = items.length - free;
+        countEl.textContent = items.length + ' материалов · бесплатно: ' + free + ' · платно: ' + paid;
+    }
+
+    function renderChips() {
+        var free = items.filter(function (i) { return i.access !== 'paid'; }).length;
+        var options = [
+            { key: 'all', label: 'Все (' + items.length + ')' },
+            { key: 'free', label: 'Бесплатные (' + free + ')' },
+            { key: 'paid', label: 'Платные (' + (items.length - free) + ')' }
+        ];
+        chips.innerHTML = '';
+        options.forEach(function (o) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'chip' + (state.access === o.key ? ' is-active' : '');
+            b.textContent = o.label;
+            b.setAttribute('role', 'tab');
+            b.addEventListener('click', function () {
+                state.access = o.key;
+                renderChips();
+                renderGrid();
+            });
+            chips.appendChild(b);
+        });
+    }
+
+    function renderGrid() {
+        grid.innerHTML = '';
+        var list = items.filter(function (it) {
+            if (state.access === 'free') return it.access !== 'paid';
+            if (state.access === 'paid') return it.access === 'paid';
+            return true;
+        });
+        if (!list.length) {
+            var d = document.createElement('div');
+            d.className = 'empty';
+            d.textContent = 'Здесь пока пусто.';
+            grid.appendChild(d);
+            return;
+        }
+        list.forEach(function (item) {
+            var unlocked = item.access === 'paid' && hasAccess();
+            var card = document.createElement('button');
+            card.type = 'button';
+            card.className = 'card';
+            card.setAttribute('aria-label', item.title || '');
+
+            var imgWrap = document.createElement('span');
+            imgWrap.className = 'card__img';
+            var img = document.createElement('img');
+            img.alt = item.title || '';
+            img.loading = 'lazy';
+            img.src = BASE + (item.cover || '');
+            img.onerror = function () { this.style.display = 'none'; };
+            imgWrap.appendChild(img);
+
+            var badge = document.createElement('span');
+            badge.className = 'card__badge' + (item.access === 'paid' && !unlocked ? ' card__badge--paid' : '');
+            if (item.access === 'paid') {
+                badge.textContent = unlocked ? '✓ доступ' : '🔒 платно';
+            } else {
+                badge.textContent = 'бесплатно';
+            }
+            imgWrap.appendChild(badge);
+
+            var title = document.createElement('span');
+            title.className = 'card__title';
+            title.textContent = item.title || '';
+
+            var meta = document.createElement('span');
+            meta.className = 'card__meta';
+            meta.textContent = categoryLabel(item.category) + ' · ' + typeLabel(item);
+
+            card.appendChild(imgWrap);
+            card.appendChild(title);
+            card.appendChild(meta);
+            card.addEventListener('click', function () { openModal(item); });
+            grid.appendChild(card);
+        });
+    }
+
+    /* ---------- окно ---------- */
+    var modal = document.getElementById('modal');
+    var mCover = document.getElementById('mCover');
+    var mMeta = document.getElementById('mMeta');
+    var mTitle = document.getElementById('mTitle');
+    var mDesc = document.getElementById('mDesc');
+    var mActions = document.getElementById('mActions');
+    var mNote = document.getElementById('mNote');
+    var closeBtn = document.getElementById('closeBtn');
+    var backdrop = document.getElementById('backdrop');
+    var lastFocus = null;
+
+    function btn(href, label, cls, dl, goalName) {
+        var a = document.createElement('a');
+        a.className = 'btn ' + cls;
+        a.href = href;
+        a.textContent = label;
+        if (/^https?:/i.test(href)) { a.target = '_blank'; a.rel = 'noopener'; }
+        if (dl) a.setAttribute('download', '');
+        if (goalName) a.addEventListener('click', function () { goal(goalName); });
+        return a;
+    }
+
+    function openModal(item) {
+        lastFocus = document.activeElement;
+        var unlocked = item.access === 'paid' && hasAccess();
+        var paidLocked = item.access === 'paid' && !unlocked;
+
+        mCover.src = BASE + (item.cover || '');
+        mCover.alt = item.title || '';
+        mMeta.textContent = categoryLabel(item.category) + ' · ' + typeLabel(item) +
+            (item.theme ? ' · ' + item.theme : '');
+        mTitle.textContent = item.title || '';
+        mDesc.textContent = item.description || '';
+        mActions.innerHTML = '';
+        mNote.innerHTML = '';
+
+        var files = filesOf(item);
+
+        if (paidLocked) {
+            mActions.appendChild(btn(BASE + (item.buyUrl || 'podpiska/'), 'Получить доступ на сайте', 'btn--primary', false, 'paid_click'));
+            mActions.appendChild(btn(VK_DONATE, 'Оформить во ВКонтакте (донат)', 'btn--donate', false, 'paid_click'));
+            var code = document.createElement('button');
+            code.type = 'button';
+            code.className = 'modal__code';
+            code.textContent = 'Ввести код доступа';
+            code.addEventListener('click', function () {
+                var v = window.prompt('Введите код доступа');
+                if (v === null) return;
+                if (tryUnlock(v)) {
+                    renderGrid();
+                    openModal(item);
+                } else {
+                    window.alert('Код не подошёл. Проверьте и попробуйте ещё раз.');
+                }
+            });
+            mActions.appendChild(code);
+            showModal();
+            return;
+        }
+
+        if (item.url) {
+            mActions.appendChild(btn(BASE + item.url, 'Открыть', 'btn--primary', false,
+                item.access === 'paid' ? 'open_paid' : 'open_material'));
+        }
+        files.forEach(function (f) {
+            mActions.appendChild(btn(BASE + f.path, f.label || 'Скачать', 'btn--file', true, 'download'));
+        });
+        if (item.access === 'paid' && unlocked) {
+            mNote.textContent = '✓ Доступ открыт — можно открывать и скачивать.';
+        }
+        if (!item.url && !files.length) {
+            mNote.textContent = 'Материал скоро появится.';
+        }
+        showModal();
+    }
+
+    function showModal() {
+        modal.hidden = false;
+        document.body.style.overflow = 'hidden';
+        closeBtn.focus();
+    }
+    function closeModal() {
+        modal.hidden = true;
+        document.body.style.overflow = '';
+        if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+    closeBtn.addEventListener('click', closeModal);
+    backdrop.addEventListener('click', closeModal);
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !modal.hidden) closeModal();
+    });
+
+    document.getElementById('codeBtn').addEventListener('click', function () {
+        var v = window.prompt('Введите код доступа');
+        if (v === null) return;
+        if (tryUnlock(v)) {
+            renderChips();
+            renderGrid();
+            window.alert('Спасибо! Доступ открыт — платные материалы теперь доступны.');
+        } else {
+            window.alert('Код не подошёл. Проверьте и попробуйте ещё раз.');
+        }
+    });
+
+    renderCounts();
+    renderChips();
+    renderGrid();
+})();
+</script>
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114948880', 'ym');
+    ym(114948880, 'init', {ssr:true, webvisor:true, clickmap:true, referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114948880" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+</body>
+</html>
