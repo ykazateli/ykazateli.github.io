@@ -246,6 +246,7 @@
         box-shadow: 0 2px 8px rgba(0,0,0,.18);
     }
     .modal__close:hover { background: #f3e2c2; }
+    .modal__cover { position: relative; }
     .modal__cover img {
         display: block;
         width: 100%;
@@ -253,6 +254,33 @@
         object-fit: cover;
         background: #eadfc8;
     }
+    .modal__cover video {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        max-height: 60vh;
+        object-fit: contain;
+        background: #111;
+    }
+    .video-play {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        background: rgba(255, 246, 232, .95);
+        color: #8a5a1f;
+        font-size: 1.4rem;
+        display: grid;
+        place-items: center;
+        padding-left: 3px;
+        border: 2px solid rgba(180, 138, 98, .5);
+        cursor: pointer;
+        z-index: 3;
+    }
+    .video-play:hover { background: #fff; transform: translate(-50%, -50%) scale(1.07); }
     .modal__content { padding: 18px 22px 22px; }
     .modal__meta {
         font-size: .76rem;
@@ -356,7 +384,7 @@
     <div class="modal__backdrop" id="backdrop"></div>
     <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
         <button class="modal__close" id="closeBtn" type="button" aria-label="Закрыть">✕</button>
-        <div class="modal__cover"><img id="mCover" alt=""></div>
+        <div class="modal__cover"><img id="mCover" alt=""><video id="mVideo" muted loop playsinline webkit-playsinline preload="auto" hidden></video><button id="mPlay" class="video-play" type="button" aria-label="Смотреть видео" hidden>▶</button></div>
         <div class="modal__content">
             <div class="modal__meta" id="mMeta"></div>
             <h2 id="mTitle"></h2>
@@ -518,6 +546,8 @@
     /* ---------- окно ---------- */
     var modal = document.getElementById('modal');
     var mCover = document.getElementById('mCover');
+    var mVideo = document.getElementById('mVideo');
+    var mPlay = document.getElementById('mPlay');
     var mMeta = document.getElementById('mMeta');
     var mTitle = document.getElementById('mTitle');
     var mDesc = document.getElementById('mDesc');
@@ -545,6 +575,19 @@
 
         mCover.src = BASE + (item.cover || '');
         mCover.alt = item.title || '';
+        if (item.video) {
+            mCover.hidden = true;
+            mVideo.hidden = false;
+            mPlay.hidden = true;
+            mVideo.src = BASE + item.video;
+            var pr = mVideo.play();
+            if (pr && pr.catch) pr.catch(function () { mPlay.hidden = false; });
+        } else {
+            try { mVideo.pause(); mVideo.removeAttribute('src'); } catch (e) {}
+            mVideo.hidden = true;
+            mPlay.hidden = true;
+            mCover.hidden = false;
+        }
         mMeta.textContent = categoryLabel(item.category) + ' · ' + typeLabel(item) +
             (item.theme ? ' · ' + item.theme : '');
         mTitle.textContent = item.title || '';
@@ -598,11 +641,13 @@
         closeBtn.focus();
     }
     function closeModal() {
+        try { mVideo.pause(); } catch (e) {}
         modal.hidden = true;
         document.body.style.overflow = '';
         if (lastFocus && lastFocus.focus) lastFocus.focus();
     }
     closeBtn.addEventListener('click', closeModal);
+    mPlay.addEventListener('click', function () { mVideo.play(); mPlay.hidden = true; });
     backdrop.addEventListener('click', closeModal);
     document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape' && !modal.hidden) closeModal();
