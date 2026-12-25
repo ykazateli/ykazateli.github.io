@@ -270,9 +270,44 @@
         return card;
     }
 
+    // ---------- Порядок карточек при «Все» ----------
+    // Сначала идут несколько бесплатных материалов, затем платные и
+    // бесплатные чередуются до конца списка.
+    var FREE_HEAD = 8;
+
+    function mixForAll(items) {
+        var head = [];
+        var rest = [];
+        var freeTaken = 0;
+        for (var i = 0; i < items.length; i++) {
+            if (items[i].access !== 'paid' && freeTaken < FREE_HEAD) {
+                head.push(items[i]);
+                freeTaken++;
+            } else {
+                rest.push(items[i]);
+            }
+        }
+        var paid = [];
+        var free = [];
+        for (var j = 0; j < rest.length; j++) {
+            (rest[j].access === 'paid' ? paid : free).push(rest[j]);
+        }
+        var out = head.slice();
+        var p = 0, f = 0;
+        while (p < paid.length || f < free.length) {
+            if (p < paid.length) out.push(paid[p++]);
+            if (f < free.length) out.push(free[f++]);
+        }
+        return out;
+    }
+
     // ---------- Сетка ----------
     function renderGrid() {
         var items = getFiltered();
+
+        if (state.access === 'all' && !state.query.trim()) {
+            items = mixForAll(items);
+        }
 
         grid.innerHTML = '';
         items.forEach(function (item, i) {
