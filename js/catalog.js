@@ -26,6 +26,21 @@ window.CATALOG = [
     
 
     {
+        id: "christmas-card",
+        title: "Рождественская открытка",
+        category: "interactive",
+        type: "открытка",
+        theme: "Рождество",
+        access: "free",
+        isNew: true,
+        cover: "assets/covers/christmas-card.png",
+        url: "christmas-card/",
+        description:
+            "Открытка от «Указателей»: звёздное небо, Вифлеемская звезда и поздравление. " +
+            "Нажмите «Открыть открытку» — и она оживёт. Можно поделиться во ВКонтакте."
+    },
+
+    {
         id: "inductive-bible-study",
         title: "Индуктивное изучение Библии",
         category: "interactive",
