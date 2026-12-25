@@ -415,7 +415,7 @@
         return it.category === 'applique';
     }
 
-    var CAT_ORDER = { interactive: 0, games: 1, applique: 2 };
+    var CAT_ORDER = { interactive: 1, games: 2, applique: 3 };
     var items = CATALOG.filter(isAppliance).sort(function (a, b) {
         var d = (CAT_ORDER[a.category] || 9) - (CAT_ORDER[b.category] || 9);
         return d !== 0 ? d : 0;
