@@ -823,6 +823,40 @@ window.CATALOG = [
     /* ==================== ИГРЫ ==================== */
 
     {
+        id: "volhv-puzzle-3x3",
+        title: "Пятнашки: «Волхвы и звезда» (3×3)",
+        category: "games",
+        type: "пазл",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/volhv-puzzle-3x3.png",
+        url: "volhv-puzzle-3x3/",
+        buyUrl: "podpiska/",
+        description:
+            "Пятнашки из 9 кусочков: передвигая фрагменты, собери картину «Волхвы и звезда». " +
+            "Простой уровень — удобно начинать с младшими. На победе — стих: «Увидев же звезду, " +
+            "они возрадовались радостью весьма великою» (Матф. 2:10)."
+    },
+
+    {
+        id: "volhv-puzzle-4x4",
+        title: "Пятнашки: «Волхвы и звезда» (4×4)",
+        category: "games",
+        type: "пазл",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/volhv-puzzle-4x4.png",
+        url: "volhv-puzzle-4x4/",
+        buyUrl: "podpiska/",
+        description:
+            "Пятнашки из 16 кусочков: собери ту же картину «Волхвы и звезда», но сложнее — " +
+            "для тех, кто уже прошёл простой уровень. На победе — стих: «Увидев же звезду, " +
+            "они возрадовались радостью весьма великою» (Матф. 2:10)."
+    },
+
+    {
         id: "kazni-egipet",
         title: "Казни над Египтом",
         category: "games",
