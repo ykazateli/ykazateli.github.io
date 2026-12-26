@@ -26,6 +26,75 @@ window.CATALOG = [
     
 
     {
+        id: "the-potter-s-house",
+        title: "Дом горшечника",
+        category: "interactive",
+        type: "урок",
+        theme: "Ветхий Завет",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/the-potter-s-house.png",
+        url: "the-potter-s-house/",
+        buyUrl: "podpiska/",
+        description:
+            "Пророк Иеремия слышит от Бога: «Встань и сойди в дом горшечника». Никакой полной " +
+            "картины и объяснений — зачем? Но он встал и пошёл… Соберите пазл — и увидите, " +
+            "куда привёл Иеремию шаг послушания, и почему иногда Бог не даёт ответы сразу."
+    },
+
+    {
+        id: "the-trial-of-Egypt",
+        title: "Суд над египетскими богами",
+        category: "interactive",
+        type: "урок",
+        theme: "Ветхий Завет",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/the-trial-of-Egypt.png",
+        url: "the-trial-of-Egypt/",
+        buyUrl: "podpiska/",
+        description:
+            "Ты знаешь историю о десяти казнях? Каждая из них — не просто бедствие, а удар " +
+            "по конкретному богу Египта. В интерактиве: 10 казней — 10 поражённых божеств, " +
+            "яркие иллюстрации и библейский стих к каждой. Выбирай картинку — изучай смысл."
+    },
+
+    {
+        id: "elena-s-lesson",
+        title: "Кто что сделал? Урок с Еленой",
+        category: "interactive",
+        type: "урок",
+        theme: "Пасха",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/elena-s-lesson.png",
+        url: "elena-s-lesson/",
+        buyUrl: "podpiska/",
+        description:
+            "Пасхальный интерактив для детей по Деяниям 2:22–24. Вместе с учителем Еленой дети " +
+            "сами увидят в Писании: что делал Иисус, что сделали люди, что сделал Бог — " +
+            "и почему смерть проиграла."
+    },
+
+    {
+        id: "let-s-take-a-peek",
+        title: "Давай подсмотрим",
+        category: "interactive",
+        type: "урок",
+        theme: "Ветхий Завет",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/let-s-take-a-peek.png",
+        url: "let-s-take-a-peek/",
+        buyUrl: "podpiska/",
+        description:
+            "За Даниилом постоянно «подсматривали»: сделает — не сделает, согрешит — не согрешит. " +
+            "Загляните за кулисы и проследите за его выбором: стол царя (Дан. 1:8), запрет " +
+            "на молитву (Дан. 6:10), ров со львами (Дан. 6:21–22). В конце — выводы о верности " +
+            "Богу в любой ситуации."
+    },
+
+    {
         id: "christmas-card",
         title: "Рождественская открытка",
         category: "interactive",
