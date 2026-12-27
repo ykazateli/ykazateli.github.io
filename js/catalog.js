@@ -823,6 +823,21 @@ window.CATALOG = [
     /* ==================== ИГРЫ ==================== */
 
     {
+        id: "volhv-puzzle",
+        title: "Пазлы: «Волхвы и звезда»",
+        category: "games",
+        type: "пазл",
+        theme: "Рождество",
+        access: "free",
+        isNew: true,
+        cover: "assets/covers/volhv-puzzle.png",
+        url: "volhv-puzzle/",
+        description:
+            "Пазлы «Волхвы и звезда»: собери картину из кусочков прямо в браузере. " +
+            "Тот же сюжет, что и в пятнашках, — но здесь детали можно перетаскивать."
+    },
+
+    {
         id: "volhv-puzzle-3x3",
         title: "Пятнашки: «Волхвы и звезда» (3×3)",
         category: "games",
