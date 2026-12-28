@@ -87,6 +87,15 @@
         return (str || '').toLowerCase().replace(/ё/g, 'е');
     }
 
+    // «Новинка» — пока не прошла дата newUntil (или если она не задана)
+    function isNewItem(item) {
+        if (!item.isNew) return false;
+        if (!item.newUntil) return true;
+        var till = new Date(item.newUntil + 'T23:59:59');
+        if (isNaN(till.getTime())) return true;
+        return new Date() <= till;
+    }
+
     // ---------- Доступ ----------
     function hasAccess() {
         try {
@@ -219,7 +228,7 @@
             : 'Бесплатно';
         cover.appendChild(badge);
 
-        if (item.isNew) {
+        if (isNewItem(item)) {
             var newBadge = document.createElement('span');
             newBadge.className = 'card__new';
             newBadge.textContent = 'Новинка';
