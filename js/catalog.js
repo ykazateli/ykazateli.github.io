@@ -26,6 +26,25 @@ window.CATALOG = [
     
 
     {
+        id: "hurry-up-for-easter",
+        title: "Лестница Авива — успеть к Пасхе",
+        category: "interactive",
+        type: "квест",
+        theme: "Пасха",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/hurry-up-for-easter.png",
+        url: "hurry-up-for-easter/",
+        buyUrl: "podpiska/",
+        description:
+            "Древний Египет. Скоро полночь — час, когда ангел-губитель пройдёт по земле, и только кровь " +
+            "агнца на косяках спасёт дом. Мальчик Авив не достаёт до верхнего дверного косяка — " +
+            "помоги ему построить лестницу из трёх ступеней: отвечай на вопросы, собирай ступени " +
+            "(Рождество, Светильник, Освобождение) и узнай, Кто есть истинный Пасхальный Агнец. " +
+            "Пасха — это Христос! Христос воскрес!"
+    },
+
+    {
         id: "the-potter-s-house",
         title: "Дом горшечника",
         category: "interactive",
@@ -1257,6 +1276,22 @@ window.CATALOG = [
     },
 
     /* ==================== АППЛИКАЦИИ ==================== */
+
+    {
+        id: "plagues-cards",
+        title: "Казни над Египтом",
+        category: "applique",
+        type: "набор",
+        theme: "Ветхий Завет",
+        access: "paid",
+        isNew: true,
+        cover: "assets/covers/plagues-cards.png",
+        file: "assets/appliques/plagues-cards.pdf",
+        buyUrl: "podpiska/",
+        description:
+            "Десять карточек-казней египетских с иллюстрациями и местами Писания (Исход 7–12). " +
+            "Одна страница для печати: разрежьте карточки — и разбирайте историю Исхода."
+    },
 
     {
         id: "fiery-furnace",
