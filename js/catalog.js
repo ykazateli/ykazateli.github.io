@@ -26,6 +26,25 @@ window.CATALOG = [
     
 
     {
+        id: "hurry-to-hear",
+        title: "Авив спешит услышать Весть",
+        category: "interactive",
+        type: "квест",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        newUntil: "2027-01-13",
+        cover: "assets/covers/hurry-to-hear.png",
+        url: "hurry-to-hear/",
+        buyUrl: "podpiska/",
+        description:
+            "Пастушок Авив загоняет овец, а остальные пастухи уже у костра — туда скоро придёт Ангел " +
+            "с радостной вестью. Помоги Авиву собрать овец и успеть к ним: расставь их по местам — " +
+            "и узнаешь три важных слова. «Ныне родился вам в городе Давидовом Спаситель, " +
+            "Который есть Христос Господь» (Лук. 2:11)."
+    },
+
+    {
         id: "hurry-up-for-easter",
         title: "Лестница Авива — успеть к Пасхе",
         category: "interactive",
