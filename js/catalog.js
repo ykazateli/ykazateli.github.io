@@ -1331,6 +1331,48 @@ window.CATALOG = [
     /* ==================== АППЛИКАЦИИ ==================== */
 
     {
+        id: "born-savior",
+        title: "Ныне родился вам Спаситель",
+        category: "applique",
+        type: "видео-аппликация",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        newUntil: "2027-01-14",
+        cover: "assets/covers/born-savior.png",
+        video: "assets/videos/born-savior.mp4",
+        buyUrl: "podpiska/",
+        files: [
+            { label: "Цветной вариант", path: "assets/appliques/born-savior-color.pdf" },
+            { label: "Чёрно-белый вариант", path: "assets/appliques/born-savior-bw.pdf" }
+        ],
+        description:
+            "Аппликация к Рождеству: ангелы и пастухи, которым Ангел возвестил: «Ныне родился вам " +
+            "в городе Давидовом Спаситель, Который есть Христос Господь» (Лука 2:11). В наборе — " +
+            "видео-пример сборки и PDF (2 файла по 2 страницы: цветной и чёрно-белый вариант)."
+    },
+
+    {
+        id: "faith-saved-you",
+        title: "Вера твоя спасла тебя",
+        category: "applique",
+        type: "видео-аппликация",
+        theme: "Жизнь Иисуса",
+        access: "paid",
+        isNew: true,
+        newUntil: "2027-01-14",
+        cover: "assets/covers/faith-saved-you.png",
+        video: "assets/videos/faith-saved-you.mp4",
+        file: "assets/appliques/faith-saved-you.pdf",
+        buyUrl: "podpiska/",
+        description:
+            "Аппликация по евангельской истории: женщина, много лет страдавшая кровотечением, " +
+            "прикоснулась к одежде Иисуса — и получила исцеление. «Дщерь! вера твоя спасла тебя; " +
+            "иди в мире и будь здорова от болезни твоей» (Марка 5:34). В наборе — видео-пример " +
+            "сборки и PDF (2 страницы: цветной и чёрно-белый вариант)."
+    },
+
+    {
         id: "plagues-cards",
         title: "Казни над Египтом",
         category: "applique",
