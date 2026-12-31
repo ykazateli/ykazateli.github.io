@@ -396,7 +396,7 @@
     </div>
 </div>
 
-<script src="../js/catalog.js?v=75"></script>
+<script src="../js/catalog.js?v=86"></script>
 <script>
 (function () {
     var CATALOG = Array.isArray(window.CATALOG) ? window.CATALOG : [];
@@ -448,6 +448,9 @@
     }
     function categoryLabel(cat) {
         return cat === 'interactive' ? 'Интерактив' : cat === 'games' ? 'Игра' : 'Аппликация';
+    }
+    function urlOf(u) {
+        return /^https?:/i.test(u) ? u : BASE + u;
     }
     function filesOf(item) {
         if (Array.isArray(item.files) && item.files.length) return item.files;
@@ -621,7 +624,7 @@
         }
 
         if (item.url) {
-            mActions.appendChild(btn(BASE + item.url, 'Открыть', 'btn--primary', false,
+            mActions.appendChild(btn(urlOf(item.url), 'Открыть', 'btn--primary', false,
                 item.access === 'paid' ? 'open_paid' : 'open_material'));
         }
         files.forEach(function (f) {
