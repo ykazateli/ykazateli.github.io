@@ -1331,6 +1331,26 @@ window.CATALOG = [
     /* ==================== АППЛИКАЦИИ ==================== */
 
     {
+        id: "living-water",
+        title: "Живая вода",
+        category: "applique",
+        type: "видео-аппликация",
+        theme: "Жизнь Иисуса",
+        access: "paid",
+        isNew: true,
+        newUntil: "2027-01-15",
+        cover: "assets/covers/living-water.png",
+        video: "assets/videos/living-water.mp4",
+        file: "assets/appliques/living-water.pdf",
+        buyUrl: "podpiska/",
+        description:
+            "Аппликация по истории о самарянке у колодца: Иисус сказал ей: «Кто будет пить воду, " +
+            "которую Я дам ему, тот не будет жаждать вовек; но вода, которую Я дам ему, сделается " +
+            "в нём источником воды, текущей в жизнь вечную» (Иоанна 4:14). В наборе — видео-пример " +
+            "сборки и PDF (2 страницы: цветной и чёрно-белый вариант)."
+    },
+
+    {
         id: "born-savior",
         title: "Ныне родился вам Спаситель",
         category: "applique",
