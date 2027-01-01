@@ -1331,6 +1331,25 @@ window.CATALOG = [
     /* ==================== АППЛИКАЦИИ ==================== */
 
     {
+        id: "born-a-son",
+        title: "Родит Сына Иисуса",
+        category: "applique",
+        type: "видео-аппликация",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        newUntil: "2027-01-15",
+        cover: "assets/covers/born-a-son.png",
+        video: "assets/videos/born-a-son.mp4",
+        file: "assets/appliques/born-a-son.pdf",
+        buyUrl: "podpiska/",
+        description:
+            "Рождественская аппликация по словам Ангела Иосифу: «Родит же Сына, и наречёшь Ему имя " +
+            "Иисус, ибо Он спасёт людей Своих от грехов их» (Матфея 1:21). В наборе — видео-пример " +
+            "сборки и PDF (2 страницы: цветной и чёрно-белый вариант)."
+    },
+
+    {
         id: "shepherds-and-angel",
         title: "Пастухи и Ангел",
         category: "applique",
