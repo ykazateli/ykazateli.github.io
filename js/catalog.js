@@ -1331,6 +1331,25 @@ window.CATALOG = [
     /* ==================== АППЛИКАЦИИ ==================== */
 
     {
+        id: "shepherds-and-angel",
+        title: "Пастухи и Ангел",
+        category: "applique",
+        type: "видео-аппликация",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        newUntil: "2027-01-15",
+        cover: "assets/covers/shepherds-and-angel.png",
+        video: "assets/videos/shepherds-and-angel.mp4",
+        file: "assets/appliques/shepherds-and-angel.pdf",
+        buyUrl: "podpiska/",
+        description:
+            "Рождественская аппликация: Ангел возвещает пастухам радостную весть — «Слава в вышних " +
+            "Богу, и на земле мир, в человецех благоволение» (Луки 2:14). В наборе — видео-пример " +
+            "сборки и PDF (одна страница для печати)."
+    },
+
+    {
         id: "living-water",
         title: "Живая вода",
         category: "applique",
