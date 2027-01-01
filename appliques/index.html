@@ -431,19 +431,7 @@
     }
 
     var CAT_ORDER = { interactive: 1, games: 2, applique: 3 };
-    var TEST_EMBED = {
-        id: '__pin-test',
-        title: 'Тест: видео из Pinterest',
-        category: 'applique',
-        type: 'видео-аппликация',
-        theme: 'Библия',
-        access: 'free',
-        cover: 'assets/covers/born-savior.png',
-        videoEmbed: '<iframe src="https://assets.pinterest.com/ext/embed.html?id=e1_AfqPShy8_VljJ1kukNHD_X_7nXj5fJMEP2J1Dq1Q9Qi98XFqBG4Q" height="714" width="345" frameborder="0" scrolling="no"></iframe>',
-        description: 'Пробная карточка: проверяем, показывается ли видео из Pinterest. Нажмите на карточку.'
-    };
-
-    var items = [TEST_EMBED].concat(CATALOG.filter(isAppliance)).sort(function (a, b) {
+    var items = CATALOG.filter(isAppliance).sort(function (a, b) {
         var d = (CAT_ORDER[a.category] || 9) - (CAT_ORDER[b.category] || 9);
         return d !== 0 ? d : 0;
     });
