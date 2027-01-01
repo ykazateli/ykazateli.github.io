@@ -263,6 +263,21 @@
         object-fit: contain;
         background: #111;
     }
+    .modal__embed {
+        display: flex;
+        justify-content: center;
+        background: #111;
+        padding: 10px 0;
+    }
+    .modal__embed iframe {
+        width: 345px;
+        max-width: 100%;
+        height: 714px;
+        max-height: 68vh;
+        border: 0;
+        border-radius: 14px;
+        background: #000;
+    }
     .video-play {
         position: absolute;
         left: 50%;
@@ -385,7 +400,7 @@
     <div class="modal__backdrop" id="backdrop"></div>
     <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
         <button class="modal__close" id="closeBtn" type="button" aria-label="Закрыть">✕</button>
-        <div class="modal__cover"><img id="mCover" alt=""><video id="mVideo" muted loop playsinline webkit-playsinline preload="auto" hidden></video><button id="mPlay" class="video-play" type="button" aria-label="Смотреть видео" hidden>▶</button></div>
+        <div class="modal__cover"><img id="mCover" alt=""><video id="mVideo" muted loop playsinline webkit-playsinline preload="auto" hidden></video><button id="mPlay" class="video-play" type="button" aria-label="Смотреть видео" hidden>▶</button><div class="modal__embed" id="mEmbed" hidden></div></div>
         <div class="modal__content">
             <div class="modal__meta" id="mMeta"></div>
             <h2 id="mTitle"></h2>
@@ -416,7 +431,19 @@
     }
 
     var CAT_ORDER = { interactive: 1, games: 2, applique: 3 };
-    var items = CATALOG.filter(isAppliance).sort(function (a, b) {
+    var TEST_EMBED = {
+        id: '__pin-test',
+        title: 'Тест: видео из Pinterest',
+        category: 'applique',
+        type: 'видео-аппликация',
+        theme: 'Библия',
+        access: 'free',
+        cover: 'assets/covers/born-savior.png',
+        videoEmbed: '<iframe src="https://assets.pinterest.com/ext/embed.html?id=e1_AfqPShy8_VljJ1kukNHD_X_7nXj5fJMEP2J1Dq1Q9Qi98XFqBG4Q" height="714" width="345" frameborder="0" scrolling="no"></iframe>',
+        description: 'Пробная карточка: проверяем, показывается ли видео из Pinterest. Нажмите на карточку.'
+    };
+
+    var items = [TEST_EMBED].concat(CATALOG.filter(isAppliance)).sort(function (a, b) {
         var d = (CAT_ORDER[a.category] || 9) - (CAT_ORDER[b.category] || 9);
         return d !== 0 ? d : 0;
     });
@@ -551,6 +578,7 @@
     var modal = document.getElementById('modal');
     var mCover = document.getElementById('mCover');
     var mVideo = document.getElementById('mVideo');
+    var mEmbed = document.getElementById('mEmbed');
     var mPlay = document.getElementById('mPlay');
     var mMeta = document.getElementById('mMeta');
     var mTitle = document.getElementById('mTitle');
@@ -579,8 +607,17 @@
 
         mCover.src = BASE + (item.cover || '');
         mCover.alt = item.title || '';
-        if (item.video) {
+        if (item.videoEmbed) {
             mCover.hidden = true;
+            try { mVideo.pause(); mVideo.removeAttribute('src'); } catch (e) {}
+            mVideo.hidden = true;
+            mPlay.hidden = true;
+            mEmbed.innerHTML = item.videoEmbed;
+            mEmbed.hidden = false;
+        } else if (item.video) {
+            mCover.hidden = true;
+            mEmbed.hidden = true;
+            mEmbed.innerHTML = '';
             mVideo.hidden = false;
             mPlay.hidden = true;
             mVideo.src = BASE + item.video;
@@ -590,6 +627,8 @@
             try { mVideo.pause(); mVideo.removeAttribute('src'); } catch (e) {}
             mVideo.hidden = true;
             mPlay.hidden = true;
+            mEmbed.hidden = true;
+            mEmbed.innerHTML = '';
             mCover.hidden = false;
         }
         mMeta.textContent = categoryLabel(item.category) + ' · ' + typeLabel(item) +
@@ -646,6 +685,8 @@
     }
     function closeModal() {
         try { mVideo.pause(); } catch (e) {}
+        mEmbed.hidden = true;
+        mEmbed.innerHTML = '';
         modal.hidden = true;
         document.body.style.overflow = '';
         if (lastFocus && lastFocus.focus) lastFocus.focus();
