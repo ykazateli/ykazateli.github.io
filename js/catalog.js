@@ -886,6 +886,40 @@ window.CATALOG = [
     /* ==================== ИГРЫ ==================== */
 
     {
+        id: "rozhdestvo-puzzle",
+        title: "Интерактивные пазлы: «С Рождеством!»",
+        category: "games",
+        type: "пазл",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        newUntil: "2027-01-16",
+        cover: "assets/covers/rozhdestvo-puzzle.png",
+        url: "rozhdestvo-puzzle/",
+        buyUrl: "podpiska/",
+        description:
+            "Пазлы «С Рождеством!»: собери рождественскую картину из кусочков прямо в браузере."
+    },
+
+    {
+        id: "blagoveshchenie",
+        title: "Интерактивная раскраска: «Благовещение» (Луки 1:31)",
+        category: "games",
+        type: "раскраска",
+        theme: "Рождество",
+        access: "paid",
+        isNew: true,
+        newUntil: "2027-01-16",
+        cover: "assets/covers/blagoveshchenie.png",
+        url: "blagoveshchenie/",
+        buyUrl: "podpiska/",
+        description:
+            "Интерактивная раскраска «Благовещение»: нажимайте на области — они закрашиваются " +
+            "выбранным цветом, результат можно сохранить. Ангел возвещает Марии: «…родишь Сына, " +
+            "и наречёшь Ему имя: Иисус» (Луки 1:31)."
+    },
+
+    {
         id: "volhv-puzzle",
         title: "Пазлы: «Волхвы и звезда»",
         category: "games",
